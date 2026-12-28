@@ -1,0 +1,62 @@
+(footprint "Test-Point-0.5mm"
+	(version 20260206)
+	(generator jlc2kicad_tool)
+	(layer "F.Cu")
+	(uuid "ae4691a5-e770-58eb-a8d8-330a0e20a580")
+	(attr smd)
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(uuid "28be9313-1401-55f1-8197-40153700612a")
+		(effects
+			(font
+				(size 0.6858 0.62865)
+				(thickness 0.1524)
+			)
+			(hide yes)
+		)
+	)
+	(property "Value" "Test-Point-0.5mm"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "bd85a0db-d318-5ead-9c81-9b4ed77566ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "0e8fcb53-903f-5a68-9ec0-ab49cf9d6314")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d22a3b9e-96a6-552c-9a8b-a250c0e6b662")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(pad "1" smd circle
+		(at 0.0 0.0 0)
+		(size 0.499999 0.499999)
+		(layers "F.Cu" "F.Mask")
+		(property pad_prop_testpoint)
+		(uuid "b7e6b2af-09e7-5f1f-9937-a8d3919ada9a")
+	)
+)

@@ -1,0 +1,37 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 20.1.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "15:00:00 SEPTEMBER 05, 2026"
+set_global_assignment -name LAST_QUARTUS_VERSION "20.1.0 Lite Edition"
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 256
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+# PIN_101 is the user-I/O/nCEO dual-purpose pad exposed on J4.  This board has
+# one FPGA, so it is safe and necessary to release nCEO after configuration.
+set_global_assignment -name RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name ON_CHIP_BITSTREAM_DECOMPRESSION OFF
+set_global_assignment -name GENERATE_RBF_FILE ON
+set_global_assignment -name OPTIMIZATION_MODE "AGGRESSIVE AREA"
+set_global_assignment -name AUTO_RESOURCE_SHARING ON
+set_global_assignment -name STATE_MACHINE_PROCESSING MINIMAL_BITS
+set_global_assignment -name PHYSICAL_SYNTHESIS_COMBO_LOGIC ON
+set_global_assignment -name PHYSICAL_SYNTHESIS_REGISTER_DUPLICATION ON
+set_global_assignment -name PHYSICAL_SYNTHESIS_REGISTER_RETIMING ON
+set_global_assignment -name AUTO_RAM_RECOGNITION ON
+set_global_assignment -name AUTO_DSP_RECOGNITION ON
+set_global_assignment -name VERILOG_MACRO "CYCLONE_IV=1"
+
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/cyclone4_clocking.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/ad9226_mode_a_fft_ep4ce6.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/fpga_status_leds.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/drm_mode_a_fft_streaming_frontend.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../fpga-ms9280-front-end/ms9280_ddc_24k.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../fpga-ms9280-front-end/drm_iq_zero_if_hilbert_q15.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../fpga-ms9280-front-end/drm_mode_a_cp_framer.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../fpga-ms9280-front-end/drm_fft576_pingpong.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../fpga-ms9280-front-end/drm_fft576_q15.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../fpga-ms9280-front-end/drm_equalized_spi_tx.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../fpga-ms9280-front-end/drm_mode_a_fft_spi_link.sv
+set_global_assignment -name SEARCH_PATH ../../fpga-ms9280-front-end
+
+set_global_assignment -name SDC_FILE ad9226_ep4ce6.sdc

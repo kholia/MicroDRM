@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!Makefile
+!FFmpeg/
+!FFmpeg/**
+!SW_CH32H417/
+!SW_CH32H417/**
+**/.git
+**/build
+SW_CH32H417/mcu-pilot/ch32h417/build*

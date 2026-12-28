@@ -1,0 +1,86 @@
+menu "Dream USB IQ FPGA link"
+
+choice USB_IQ_SAMPLE_SOURCE
+    prompt "USB audio sample source"
+    default USB_IQ_SOURCE_FPGA_I2S
+
+config USB_IQ_SOURCE_FPGA_I2S
+    bool "FPGA I2S input"
+
+config USB_IQ_SOURCE_INTERNAL_TONE
+    bool "ESP32-S3 internal 1 kHz diagnostic tone"
+
+endchoice
+
+config USB_IQ_USB_VID
+    hex "Composite USB vendor ID"
+    default 0x303A
+
+config USB_IQ_USB_PID
+    hex "Composite USB product ID"
+    default 0x4010
+
+config USB_IQ_USB_MANUFACTURER
+    string "Composite USB manufacturer"
+    default "Dream"
+
+config USB_IQ_USB_PRODUCT
+    string "Composite USB product"
+    default "Dream IQ + Console"
+
+config USB_IQ_USB_SERIAL
+    string "Composite USB serial number"
+    default "DREAMIQCDC01"
+
+config USB_IQ_TINYUSB_TASK_PRIORITY
+    int "TinyUSB device task priority"
+    range 1 24
+    default 8
+
+config USB_IQ_TINYUSB_TASK_CORE
+    int "TinyUSB device task core (-1 means unpinned)"
+    range -1 1
+    default -1
+
+config USB_IQ_AUDIO_TASK_PRIORITY
+    int "UAC2 sample producer task priority"
+    range 1 24
+    default 9
+
+config USB_IQ_FPGA_BCLK_GPIO
+    int "FPGA I2S BCLK input GPIO"
+    range 0 48
+    default 1
+    depends on USB_IQ_SOURCE_FPGA_I2S
+
+config USB_IQ_FPGA_WS_GPIO
+    int "FPGA I2S WS/LRCK input GPIO"
+    range 0 48
+    default 2
+    depends on USB_IQ_SOURCE_FPGA_I2S
+
+config USB_IQ_FPGA_DATA_GPIO
+    int "FPGA I2S DATA input GPIO"
+    range 0 48
+    default 12
+    depends on USB_IQ_SOURCE_FPGA_I2S
+
+config USB_IQ_FPGA_LOCK_GPIO
+    int "FPGA PLL-lock input GPIO"
+    range 0 48
+    default 13
+    depends on USB_IQ_SOURCE_FPGA_I2S
+
+config USB_IQ_FPGA_RESET_N_GPIO
+    int "FPGA reset_n open-drain output GPIO (-1 disables it)"
+    range -1 48
+    default -1
+    depends on USB_IQ_SOURCE_FPGA_I2S
+
+config USB_IQ_FPGA_TUNE_TX_GPIO
+    int "FPGA tuning UART TX GPIO"
+    range 0 48
+    default 14
+    depends on USB_IQ_SOURCE_FPGA_I2S
+
+endmenu

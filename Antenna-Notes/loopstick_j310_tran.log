@@ -1,0 +1,60 @@
+LTspice 26.0.2 for MacOS
+Circuit: /Users/dkholia/repos/MicroDRM/Antenna-Notes/loopstick_j310_tran.cir
+Start Time: Sun Dec  6 16:49:54 2026
+Options:plotwinsize=0
+
+.step v_bat=3.7
+solver = Normal
+Maximum thread count: 14
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_bat=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_bat=4.2
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 10.535 seconds.
+
+Files loaded:
+/Users/dkholia/repos/MicroDRM/Antenna-Notes/loopstick_j310_tran.cir
+/Users/dkholia/repos/MicroDRM/Antenna-Notes/loopstick_j310_core.inc
+
+
+Measurement: drain_dc
+  step	AVG(V(drain) )	FROM	TO
+     1	3.70000004768	0.00028	0.0003
+     2	4	0.00028	0.0003
+     3	4.19999980927	0.00028	0.0003
+
+Measurement: source_dc
+  step	AVG(V(source) )	FROM	TO
+     1	2.54721266511	0.00028	0.0003
+     2	2.54903317692	0.00028	0.0003
+     3	2.55024018048	0.00028	0.0003
+
+Measurement: vds_dc
+  step	AVG(V(drain,source) )	FROM	TO
+     1	1.15278738258	0.00028	0.0003
+     2	1.45096682308	0.00028	0.0003
+     3	1.64975962879	0.00028	0.0003
+
+Measurement: adc_dc
+  step	AVG(V(adc) )	FROM	TO
+     1	1.64999989801	0.00028	0.0003
+     2	1.64999989796	0.00028	0.0003
+     3	1.64999990075	0.00028	0.0003
+
+Measurement: loopstick_pp
+  step	PP(V(loopstick) )	FROM	TO
+     1	0.0021081463201	0.00028	0.0003
+     2	0.00210544152651	0.00028	0.0003
+     3	0.00210361171048	0.00028	0.0003
+
+Measurement: adc_pp
+  step	PP(V(adc) )	FROM	TO
+     1	0.00178027153015	0.00028	0.0003
+     2	0.00177872180939	0.00028	0.0003
+     3	0.00177800655365	0.00028	0.0003

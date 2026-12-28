@@ -1,0 +1,2 @@
+# Preserve the explicitly scheduled complex MAC and inferred memories.
+set RETIMING "None"

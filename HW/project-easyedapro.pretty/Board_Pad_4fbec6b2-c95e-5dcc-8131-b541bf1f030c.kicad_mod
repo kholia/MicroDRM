@@ -1,0 +1,62 @@
+(footprint "Board_Pad_4fbec6b2-c95e-5dcc-8131-b541bf1f030c"
+	(version 20260206)
+	(generator jlc2kicad_tool)
+	(layer "F.Cu")
+	(uuid "b9c19f6c-0b97-5bac-9cab-42d8d6d931ec")
+	(attr through_hole board_only exclude_from_bom)
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7cea74c4-7438-504f-a408-1d152e32fc2e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(property "Value" "Board_Pad_4fbec6b2-c95e-5dcc-8131-b541bf1f030c"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f1e2bdc2-0cd4-5ead-a0ca-b5282b3406c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3e597ae5-e311-5fe8-b1e2-8a4ff3138ddd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "80a79b6e-5ea0-54ca-8708-a270497ddb6c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0.0 0.0 0)
+		(size 3.048 3.048)
+		(drill 2.4384)
+		(layers "*.Cu" "*.Mask")
+		(uuid "27c7035c-20df-5e39-806d-4157bdf72c5b")
+	)
+)

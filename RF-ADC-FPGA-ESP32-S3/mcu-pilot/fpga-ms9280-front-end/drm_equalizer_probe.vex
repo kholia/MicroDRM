@@ -1,0 +1,12 @@
+# Fitting-only serial pinout. Production placement follows the PCB.
+equalizer_clk PIN_23
+reset_n PIN_24
+received_bit PIN_1
+channel_bit PIN_2
+data_shift PIN_3
+cell_valid PIN_6
+result_ready PIN_7
+cell_ready PIN_28
+result_valid PIN_110
+result_data PIN_111
+zero_channel PIN_112

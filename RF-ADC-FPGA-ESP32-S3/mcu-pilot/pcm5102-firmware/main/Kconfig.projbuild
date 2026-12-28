@@ -1,0 +1,18 @@
+menu "PCM5102A audio output"
+
+    config DREAM_PCM5102_BCLK_GPIO
+        int "PCM5102A BCK GPIO"
+        range 0 54
+        default 51
+
+    config DREAM_PCM5102_WS_GPIO
+        int "PCM5102A LCK/LRCK/WS GPIO"
+        range 0 54
+        default 31
+
+    config DREAM_PCM5102_DOUT_GPIO
+        int "PCM5102A DIN GPIO"
+        range 0 54
+        default 30
+
+endmenu

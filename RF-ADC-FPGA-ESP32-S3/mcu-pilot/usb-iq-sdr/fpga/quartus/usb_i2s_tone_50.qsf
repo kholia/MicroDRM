@@ -1,0 +1,36 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY fpga_i2s_tone_ep4ce6_50
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY ../build/tone-50
+set_global_assignment -name SDC_FILE tone_timing.sdc
+set_global_assignment -name OPTIMIZATION_MODE "AGGRESSIVE AREA"
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/fpga_i2s_tone_ep4ce6_50.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/iq_i2s_tx.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../../fpga-ad9226-cyclone4/rtl/cyclone4_clocking.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../../fpga-ad9226-cyclone4/rtl/fpga_status_leds.sv
+
+set_location_assignment PIN_24 -to ref_clk
+set_location_assignment PIN_30 -to adc_ground_guard[0]
+set_location_assignment PIN_31 -to adc_ground_guard[1]
+set_location_assignment PIN_39 -to s3_bclk
+set_location_assignment PIN_38 -to s3_data
+set_location_assignment PIN_42 -to s3_ws
+set_location_assignment PIN_43 -to clock_locked
+set_location_assignment PIN_1  -to status_led_n[4]
+set_location_assignment PIN_2  -to status_led_n[3]
+set_location_assignment PIN_3  -to status_led_n[2]
+set_location_assignment PIN_7  -to status_led_n[1]
+set_location_assignment PIN_11 -to status_led_n[0]
+
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to ref_clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_ground_guard[*]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_bclk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_data
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_ws
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clock_locked
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to status_led_n[*]
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name ENABLE_INIT_DONE_OUTPUT OFF
+
+set_global_assignment -name LAST_QUARTUS_VERSION "20.1.0 Lite Edition"

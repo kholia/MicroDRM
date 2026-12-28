@@ -1,0 +1,64 @@
+menu "Dream live SpyServer receiver"
+
+config DREAM_WIFI_SSID
+    string "Wi-Fi SSID"
+    default "home"
+
+config DREAM_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+
+config DREAM_SPYSERVER_HOST
+    string "SpyServer IPv4 address"
+    default "192.168.1.53"
+
+config DREAM_SPYSERVER_PORT
+    int "SpyServer TCP port"
+    range 1 65535
+    default 5555
+
+config DREAM_SPYSERVER_FREQUENCY
+    int "SpyServer center frequency in Hz"
+    default 778000
+
+config DREAM_SPYSERVER_GAIN
+    int "SpyServer gain index"
+    range 0 100
+    default 8
+
+config DREAM_FRONTEND_OFFSET_HZ
+    int "DRM carrier offset mixed to zero Hz"
+    range -96000 96000
+    default 5000
+
+config DREAM_FRONTEND_GAIN_SHIFT
+    int "Q15 front-end gain shift"
+    range 0 4
+    default 4
+
+config DREAM_IQ_PREFILL_MS
+    int "IQ prefill before starting Dream"
+    range 250 3000
+    default 1000
+
+config DREAM_AUDIO_PREFILL_MS
+    int "PCM prefill before starting I2S"
+    range 250 3000
+    default 750
+
+config DREAM_PCM5102_BCLK_GPIO
+    int "PCM5102A BCK GPIO"
+    range 0 54
+    default 51
+
+config DREAM_PCM5102_WS_GPIO
+    int "PCM5102A LRCK/WS GPIO"
+    range 0 54
+    default 31
+
+config DREAM_PCM5102_DOUT_GPIO
+    int "PCM5102A DIN GPIO"
+    range 0 54
+    default 30
+
+endmenu

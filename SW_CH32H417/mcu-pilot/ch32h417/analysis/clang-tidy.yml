@@ -1,0 +1,16 @@
+Checks: >-
+  -*,
+  clang-analyzer-*,
+  bugprone-argument-comment,
+  bugprone-assert-side-effect,
+  bugprone-infinite-loop,
+  bugprone-misplaced-operator-in-strlen-in-alloc,
+  bugprone-sizeof-container,
+  bugprone-sizeof-expression,
+  bugprone-suspicious-memset-usage,
+  bugprone-undefined-memory-manipulation,
+  performance-move-const-arg,
+  performance-no-int-to-ptr
+WarningsAsErrors: ''
+HeaderFilterRegex: '(dream-2\\.3|fdk-aac|mcu-pilot)/.*'
+FormatStyle: none

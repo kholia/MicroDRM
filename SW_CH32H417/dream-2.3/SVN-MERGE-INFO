@@ -1,0 +1,23 @@
+Tracked source provenance
+=========================
+
+Local line:
+  svn://svn.code.sf.net/p/drm/code/branches/dream-ollie-deployed@1418
+
+Merged upstream:
+  svn://svn.code.sf.net/p/drm/code/branches/dream-mjf@1513
+
+Conceptual three-way merge base:
+  svn://svn.code.sf.net/p/drm/code/branches/dream-ollie@1381
+
+Merged on 2026-08-23. The merge retains the deployed branch's HTTP/HTTPS RSCI,
+RAMA AAC, AM/RSCI, mode-switching, and I/Q recording work while incorporating
+the later dream-mjf fixes and Qt 6 port.
+
+Post-merge compatibility adjustments:
+  * Updated the console SetFrequency call for the current two-argument API.
+  * Retained <fstream> in DABMOT.cpp, which is required for std::ofstream.
+
+Validation:
+  Ubuntu 26.04 ARM64, GCC 15, Qt 5 console build with FDK-AAC, Opus,
+  libsndfile, SpeexDSP, PulseAudio, and libpcap: passed.

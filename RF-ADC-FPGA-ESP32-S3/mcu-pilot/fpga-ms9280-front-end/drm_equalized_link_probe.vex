@@ -1,0 +1,20 @@
+# Fitting-only serial pinout. Production placement follows the PCB.
+link_clk PIN_23
+reset_n PIN_24
+data_i_bit PIN_1
+data_q_bit PIN_2
+data_shift PIN_3
+cfg_valid PIN_44
+coefficient_valid PIN_128
+coefficient_last PIN_6
+pilot_valid PIN_7
+pilot_last PIN_8
+received_valid PIN_42
+received_last PIN_10
+start PIN_11
+ready_status PIN_28
+spi_clk PIN_110
+spi_data PIN_111
+spi_cs_n PIN_112
+frame_done PIN_113
+format_error PIN_114

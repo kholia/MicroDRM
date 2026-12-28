@@ -1,0 +1,38 @@
+diff --git a/libavcodec/aac/aacdec.c b/libavcodec/aac/aacdec.c
+--- a/libavcodec/aac/aacdec.c
++++ b/libavcodec/aac/aacdec.c
+@@ -1185,2 +1185,6 @@
+     case AOT_ER_AAC_ELD:
++#if defined(FFMPEG_MCU_DRM_MONO)
++        /* The fixed DRM xHE image has no AAC-ELD IMDCT/window tables. */
++        return AVERROR(ENOSYS);
++#endif
+         if ((ret = decode_eld_specific_config(ac, avctx, gb,
+diff --git a/libavcodec/aac/aacdec_dsp_template.c b/libavcodec/aac/aacdec_dsp_template.c
+--- a/libavcodec/aac/aacdec_dsp_template.c
++++ b/libavcodec/aac/aacdec_dsp_template.c
+@@ -538,6 +538,7 @@
+     memcpy(saved, buf + 256, 256 * sizeof(*saved));
+ }
+ 
++#if !defined(FFMPEG_MCU_DRM_MONO)
+ static void AAC_RENAME(imdct_and_windowing_eld)(AACDecContext *ac, SingleChannelElement *sce)
+ {
+     UINTFLOAT *in   = sce->AAC_RENAME(coeffs);
+@@ -600,6 +601,7 @@
+     memmove(saved + n, saved, 2 * n * sizeof(*saved));
+     memcpy( saved,       buf,     n * sizeof(*saved));
+ }
++#endif
+ 
+ static void AAC_RENAME(clip_output)(AACDecContext *ac, ChannelElement *che,
+                                     int type, int samples)
+@@ -678,6 +680,8 @@
+     SET(imdct_and_windowing_768);
+     SET(imdct_and_windowing_960);
+     SET(imdct_and_windowing_ld);
++#if !defined(FFMPEG_MCU_DRM_MONO)
+     SET(imdct_and_windowing_eld);
++#endif
+ 
+     SET(apply_dependent_coupling);

@@ -1,0 +1,15 @@
+diff --git a/mcu-pilot/live-emulator/p4/managed_components/espressif__esp_hosted/host/drivers/transport/transport_drv.c b/mcu-pilot/live-emulator/p4/managed_components/espressif__esp_hosted/host/drivers/transport/transport_drv.c
+--- a/mcu-pilot/live-emulator/p4/managed_components/espressif__esp_hosted/host/drivers/transport/transport_drv.c
++++ b/mcu-pilot/live-emulator/p4/managed_components/espressif__esp_hosted/host/drivers/transport/transport_drv.c
+@@ -88,9 +88,10 @@ static void transport_driver_event_handler(uint8_t event)
+ 		{
+ 			/* Initiate control path now */
+ 			ESP_LOGI(TAG, "Base transport is set-up, TRANSPORT_TX_ACTIVE");
++			/* Publish readiness before callbacks/pollers observe the event. */
++			transport_state = TRANSPORT_TX_ACTIVE;
+ 			if (transport_esp_hosted_up_cb)
+ 				transport_esp_hosted_up_cb();
+-			transport_state = TRANSPORT_TX_ACTIVE;
+ 			break;
+ 		}
+

@@ -1,0 +1,28 @@
+* Untuned loopstick / J310 / selectable post-buffer gain into the MCU ADC
+.include loopstick_j310_core.inc
+.param WANTED_PEAK=1m GBW=50Meg RAIL_MARGIN=100m C_MCU_IN=10p
+Bpickup emf 0 V=WANTED_PEAK*sin(2*pi*1Meg*time)+BLOCKER_PEAK*sin(2*pi*792k*time)
+.step param GAIN list 1 4
+.step param BLOCKER_PEAK list 0 100m 600m
+
+* The core node "adc" now feeds the amplifier. Its 10 pF represents the
+* amplifier input and wiring. The MCU pin load is on adc_gain.
+* Behavioral headroom model with a closed-loop pole at GBW/GAIN.
+Egain command bias adc bias {GAIN}
+Rbandwidth command linear_out 1k
+Cbandwidth linear_out bias {GAIN/(2*pi*1k*GBW)}
+Blimit op_out 0 V=limit(V(linear_out),RAIL_MARGIN,V(vdda)-RAIL_MARGIN)
+Risolation op_out adc_gain 33
+Cpin adc_gain 0 {C_MCU_IN}
+
+.tran 0 1m 450u 10n
+.options reltol=1e-5 plotwinsize=0
+.save V(emf) V(adc) V(adc_gain) V(linear_out) V(bias)
+
+.meas TRAN pre_gain_pp PP V(adc) FROM 500u TO 1m
+.meas TRAN linear_min MIN V(linear_out) FROM 500u TO 1m
+.meas TRAN linear_max MAX V(linear_out) FROM 500u TO 1m
+.meas TRAN adc_min MIN V(adc_gain) FROM 500u TO 1m
+.meas TRAN adc_max MAX V(adc_gain) FROM 500u TO 1m
+.meas TRAN adc_pp PP V(adc_gain) FROM 500u TO 1m
+.end

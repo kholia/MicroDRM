@@ -1,0 +1,69 @@
+--- a/libavcodec/aacsbr_template.c
++++ b/libavcodec/aacsbr_template.c
+@@ -406,8 +406,25 @@
+     const int8_t *sbr_offset_ptr;
+     int16_t stop_dk[13];
+ 
+-    const int table_rate = sbr->analysis_bands == 16 ?
+-                           sbr->sample_rate / 2 : sbr->sample_rate;
++    const int quad_usac = sbr->usac && sbr->analysis_bands == 16 &&
++                          sbr->sample_rate == 38400;
++    int table_rate = sbr->analysis_bands == 16 && !quad_usac ?
++                     sbr->sample_rate / 2 : sbr->sample_rate;
++    /* 38.4 kHz USAC permits an explicitly signalled output rate. Its start-band table
++     * uses the nominal rate; stop bands use the actual output rate. The
++     * quad-rate QMF has half the start/stop scale of dual-rate SBR. */
++    if (quad_usac) {
++        static const unsigned rates[][2] = {
++            {0, 16000}, {18783, 22050}, {23004, 24000}, {27713, 32000},
++            {35777, 40000}, {42000, 44100}, {46009, 48000},
++            {55426, 64000}, {75132, 88200}, {92017, 96000}
++        };
++        for (int i = FF_ARRAY_ELEMS(rates) - 1; i >= 0; i--)
++            if (sbr->sample_rate >= rates[i][0]) {
++                table_rate = rates[i][1];
++                break;
++            }
++    }
+ 
+     switch (table_rate) {
+     case 16000:
+@@ -422,6 +439,13 @@
+     case 32000:
+         sbr_offset_ptr = sbr_offset[3];
+         break;
++    case 40000: {
++        static const int8_t offset_40[16] = {
++            -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 15, 17, 19
++        };
++        sbr_offset_ptr = offset_40;
++        break;
++    }
+     case 44100: case 48000: case 64000:
+         sbr_offset_ptr = sbr_offset[4];
+         break;
+@@ -443,8 +467,12 @@
+ 
+     start_min = ((temp << (sbr->analysis_bands == 16 ? 6 : 7)) +
+                  (table_rate >> 1)) / table_rate;
++    if (quad_usac)
++        temp = sbr->sample_rate < 32000 ? 3000 :
++               sbr->sample_rate < 64000 ? 4000 : 5000;
++    const int stop_rate = quad_usac ? sbr->sample_rate : table_rate;
+     stop_min  = ((temp << (sbr->analysis_bands == 16 ? 7 : 8)) +
+-                 (table_rate >> 1)) / table_rate;
++                 (stop_rate >> 1)) / stop_rate;
+ 
+     sbr->k[0] = start_min + sbr_offset_ptr[spectrum->bs_start_freq];
+ 
+@@ -466,7 +494,9 @@
+     sbr->k[2] = FFMIN(64, sbr->k[2]);
+ 
+     // Requirements (14496-3 sp04 p205)
+-    if (table_rate <= 32000) {
++    if (quad_usac) {
++        max_qmf_subbands = 56;
++    } else if (table_rate <= 32000) {
+         max_qmf_subbands = 48;
+     } else if (sbr->sample_rate == 44100) {
+         max_qmf_subbands = 35;

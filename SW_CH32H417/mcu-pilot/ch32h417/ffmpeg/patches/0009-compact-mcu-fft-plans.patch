@@ -1,0 +1,51 @@
+diff --git a/libavutil/tx.c b/libavutil/tx.c
+index f2673f7f49..a45d49bf86 100644
+--- a/libavutil/tx.c
++++ b/libavutil/tx.c
+@@ -268,7 +268,7 @@ static void reset_ctx(AVTXContext *s, int free_sub)
+         return;
+
+     if (s->sub)
+-        for (int i = 0; i < TX_MAX_SUB; i++)
++        for (int i = 0; i < TX_SUB_CONTEXTS; i++)
+             reset_ctx(&s->sub[i], free_sub + 1);
+
+     if (s->cd_self && s->cd_self->uninit)
+@@ -734,6 +734,9 @@ av_cold int ff_tx_init_subtx(AVTXContext *s, enum AVTXType type,
+     AVBPrint bp;
+ #endif
+
++    if (s->nb_sub >= TX_SUB_CONTEXTS)
++        return AVERROR(ENOSYS);
++
+     /* We still accept functions marked with SLOW, even if the CPU is
+      * marked with the same flag, but we give them lower priority. */
+     const int cpu_flags = av_get_cpu_flags();
+@@ -842,7 +845,7 @@ av_cold int ff_tx_init_subtx(AVTXContext *s, enum AVTXType type,
+ #endif
+
+     if (!s->sub) {
+-        s->sub = sub = av_mallocz(TX_MAX_SUB*sizeof(*sub));
++        s->sub = sub = av_mallocz(TX_SUB_CONTEXTS*sizeof(*sub));
+         if (!sub) {
+             ret = AVERROR(ENOMEM);
+             goto end;
+diff --git a/libavutil/tx_priv.h b/libavutil/tx_priv.h
+index d3fcdbf563..6f28dc46b0 100644
+--- a/libavutil/tx_priv.h
++++ b/libavutil/tx_priv.h
+@@ -193,6 +193,14 @@ typedef struct FFTXCodeletOptions {
+ /* Maximum amount of subtransform functions, subtransforms and factors. Arbitrary. */
+ #define TX_MAX_SUB 4
+
++#if defined(FFMPEG_MCU_DRM_MONO)
++/* Scalar AAC/USAC codelets need at most two child contexts. Keep the
++ * independent factor and dispatch-array bounds unchanged. */
++#define TX_SUB_CONTEXTS 2
++#else
++#define TX_SUB_CONTEXTS TX_MAX_SUB
++#endif
++
+ /* Maximum number of returned results for ff_tx_decompose_length. Arbitrary. */
+ #define TX_MAX_DECOMPOSITIONS 512
+

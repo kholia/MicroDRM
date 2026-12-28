@@ -1,0 +1,45 @@
+* Loopstick / J310 / ADC - two-tone output third-order intercept
+.include loopstick_j310_core.inc
+* Drive the untuned loopstick with equal tones at 1.021 and 1.023 MHz.
+Bpickup emf 0 V=TONE_PEAK*(sin(2*pi*1021k*time)+sin(2*pi*1023k*time))
+.step param R_SOURCE list 270 470 680 1k
+.step param V_BAT list 3.7 4.2
+.step param TONE_PEAK list 80m 150m
+.tran 0 2m 0 5n
+.options reltol=1e-5 plotwinsize=0
+
+* Recover tone magnitudes by averaging in-phase and quadrature products over
+* 1 ms, an integer number of periods at all four analysis frequencies.
+Bsin1019 sin1019 0 V=V(adc,bias)*sin(2*pi*1019k*time)
+Bcos1019 cos1019 0 V=V(adc,bias)*cos(2*pi*1019k*time)
+Bsin1021 sin1021 0 V=V(adc,bias)*sin(2*pi*1021k*time)
+Bcos1021 cos1021 0 V=V(adc,bias)*cos(2*pi*1021k*time)
+Bsin1023 sin1023 0 V=V(adc,bias)*sin(2*pi*1023k*time)
+Bcos1023 cos1023 0 V=V(adc,bias)*cos(2*pi*1023k*time)
+Bsin1025 sin1025 0 V=V(adc,bias)*sin(2*pi*1025k*time)
+Bcos1025 cos1025 0 V=V(adc,bias)*cos(2*pi*1025k*time)
+.save V(adc) V(bias) V(source) I(Rsource)
++ V(sin1019) V(cos1019) V(sin1021) V(cos1021)
++ V(sin1023) V(cos1023) V(sin1025) V(cos1025)
+
+.meas TRAN source_current AVG I(Rsource) FROM 1m TO 2m
+.meas TRAN sin1019 AVG V(sin1019) FROM 1m TO 2m
+.meas TRAN cos1019 AVG V(cos1019) FROM 1m TO 2m
+.meas TRAN sin1021 AVG V(sin1021) FROM 1m TO 2m
+.meas TRAN cos1021 AVG V(cos1021) FROM 1m TO 2m
+.meas TRAN sin1023 AVG V(sin1023) FROM 1m TO 2m
+.meas TRAN cos1023 AVG V(cos1023) FROM 1m TO 2m
+.meas TRAN sin1025 AVG V(sin1025) FROM 1m TO 2m
+.meas TRAN cos1025 AVG V(cos1025) FROM 1m TO 2m
+.meas TRAN im3_lower_rms PARAM sqrt(2*(sin1019*sin1019+cos1019*cos1019))
+.meas TRAN tone_lower_rms PARAM sqrt(2*(sin1021*sin1021+cos1021*cos1021))
+.meas TRAN tone_upper_rms PARAM sqrt(2*(sin1023*sin1023+cos1023*cos1023))
+.meas TRAN im3_upper_rms PARAM sqrt(2*(sin1025*sin1025+cos1025*cos1025))
+
+* Use dBV referenced to 1 Vrms at the high-impedance ADC node.
+.meas TRAN im3_lower_dbc PARAM 20*log10(im3_lower_rms/tone_lower_rms)
+.meas TRAN im3_upper_dbc PARAM 20*log10(im3_upper_rms/tone_upper_rms)
+.meas TRAN oip3_lower_dbv PARAM 20*log10(tone_lower_rms)-im3_lower_dbc/2
+.meas TRAN oip3_upper_dbv PARAM 20*log10(tone_upper_rms)-im3_upper_dbc/2
+.meas TRAN oip3_dbv PARAM min(oip3_lower_dbv,oip3_upper_dbv)
+.end

@@ -1,0 +1,17 @@
+# HardwareRX AG16KL144A mapping exported from the updated KiCad schematic.
+fpga_clk PIN_23
+adc_clk_out PIN_44
+adc_data[0] PIN_128
+adc_data[1] PIN_132
+adc_data[2] PIN_129
+adc_data[3] PIN_133
+adc_data[4] PIN_135
+adc_data[5] PIN_137
+adc_data[6] PIN_138
+adc_data[7] PIN_141
+adc_data[8] PIN_142
+adc_data[9] PIN_143
+adc_otr PIN_144
+s3_dclk PIN_12
+s3_data PIN_13
+s3_cs_n PIN_39

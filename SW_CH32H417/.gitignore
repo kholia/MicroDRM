@@ -1,0 +1,8 @@
+/build/
+/mcu-pilot/ch32h417/build*/
+/mcu-pilot/ch32h417-usb-fixture/build/
+/dream-2.3/.qmake.stash
+/dream-2.3/Makefile
+__pycache__/
+!/fdk-aac/tests/**/*.xml
+/dream-2.3/src/GUI-QT/languages/*.qm

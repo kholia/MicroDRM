@@ -1,0 +1,2 @@
+# Unified diff context includes a leading space on otherwise blank lines.
+decdrm-embedded.patch -whitespace

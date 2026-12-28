@@ -1,0 +1,7 @@
+source common.qsf
+source board_io.qsf
+set_global_assignment -name TOP_LEVEL_ENTITY ad9226_mode_a_fft_ep4ce6_27
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY ../build/27
+set_global_assignment -name SDC_FILE reference_27m.sdc
+set_location_assignment PIN_90 -to ref_clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to ref_clk

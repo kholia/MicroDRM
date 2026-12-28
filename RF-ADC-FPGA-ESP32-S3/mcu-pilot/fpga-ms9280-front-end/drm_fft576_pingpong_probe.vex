@@ -1,0 +1,12 @@
+# Fitting-only serial pinout. Production placement follows the PCB.
+adc_clk PIN_23
+reset_n PIN_24
+sample_i_bit PIN_1
+sample_q_bit PIN_2
+sample_shift PIN_3
+sample_valid PIN_6
+stream_ready PIN_8
+sample_ready PIN_28
+stream_valid PIN_110
+stream_data PIN_111
+frame_done PIN_112

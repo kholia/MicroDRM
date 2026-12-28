@@ -1,0 +1,7 @@
+set_instance_assignment -name IO_STANDARD -to fpga_clk "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to adc_clk_out "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to adc_data "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to adc_otr "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to s3_dclk "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to s3_data "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to s3_cs_n "3.3-V LVTTL"

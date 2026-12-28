@@ -1,0 +1,9 @@
+source common.qsf
+source board_io.qsf
+set_global_assignment -name TOP_LEVEL_ENTITY ad9226_mode_a_fft_ep4ce6_50
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY ../build/50
+set_global_assignment -name SDC_FILE reference_50m.sdc
+set_location_assignment PIN_24 -to ref_clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to ref_clk
+
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"

@@ -1,0 +1,57 @@
+menu "Dream split-OFDM ESP32-S3 receiver"
+
+config DREAM_WIFI_SSID
+    string "Wi-Fi SSID"
+    default "home"
+
+config DREAM_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+
+config DREAM_OFDM_LISTEN_PORT
+    int "Host OFDM TCP listen port"
+    range 1 65535
+    default 7373
+
+config DREAM_SPLIT_EQUALIZED
+    bool "Accept host-equalized cells instead of raw OFDM carriers"
+    default y
+    help
+        Move pilot synchronization plus channel estimation/equalization to the
+        host. The S3 still performs cell demapping, FAC/SDC/MSC FEC, xHE-AAC,
+        and PCM output.
+
+config DREAM_PCM_RING_MS
+    int "Decoded PCM ring duration in milliseconds"
+    range 1000 5000
+    default 2000
+
+config DREAM_AUDIO_PREFILL_MS
+    int "PCM prefill before starting I2S"
+    range 250 3000
+    default 1500
+
+config DREAM_PCM_TASK_CORE
+    int "PCM DMA feeder core"
+    range 0 1
+    default 0
+    help
+        Core 0 has ample headroom in the equalized-cell split. Keeping the
+        feeder there leaves core 1 exclusively available to xHE-AAC.
+
+config DREAM_PCM5102_BCLK_GPIO
+    int "PCM5102A BCK GPIO"
+    range 0 48
+    default 1
+
+config DREAM_PCM5102_WS_GPIO
+    int "PCM5102A LRCK/WS GPIO"
+    range 0 48
+    default 2
+
+config DREAM_PCM5102_DOUT_GPIO
+    int "PCM5102A DIN GPIO"
+    range 0 48
+    default 12
+
+endmenu

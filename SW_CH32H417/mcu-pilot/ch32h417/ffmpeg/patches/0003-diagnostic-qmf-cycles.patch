@@ -1,0 +1,57 @@
+diff --git a/libavcodec/aacsbr_template.c b/libavcodec/aacsbr_template.c
+--- a/libavcodec/aacsbr_template.c
++++ b/libavcodec/aacsbr_template.c
+@@ -38,6 +38,16 @@
+ #include "libavutil/qsort.h"
+ #include "libavutil/mem.h"
+ 
++#if defined(__riscv) && defined(FFMPEG_MCU_DRM_MONO)
++volatile uint64_t ffmpeg_ch32_qmf_cycles[2];
++static inline uint32_t ffmpeg_ch32_cycle_now(void)
++{
++    uint32_t cycles;
++    __asm__ volatile("csrr %0, cycle" : "=r"(cycles));
++    return cycles;
++}
++#endif
++
+ typedef struct ExtChannelElement {
+     ChannelElement ch;
+ #if defined(FFMPEG_STM32H743_DRM_MONO)
+@@ -1646,5 +1658,8 @@
+ static void sbr_qmf_analysis_16(const float *in, SBRData *data, int buf_idx)
+ {
++#if defined(__riscv) && defined(FFMPEG_MCU_DRM_MONO)
++    const uint32_t cycle_start = ffmpeg_ch32_cycle_now();
++#endif
+     float *state = data->analysis_filterbank_samples;
+     float windowed[32];
+     int state_pos = data->analysis_filterbank_pos_16;
+@@ -1716,6 +1731,9 @@
+ 
+     data->analysis_filterbank_pos_16 = state_pos;
+     data->analysis_filterbank_coeff_16 = coeff_1 % 640;
++#if defined(__riscv) && defined(FFMPEG_MCU_DRM_MONO)
++    ffmpeg_ch32_qmf_cycles[0] += (uint32_t)(ffmpeg_ch32_cycle_now() - cycle_start);
++#endif
+ }
+ 
+ static void sbr_qmf_analysis_24(const float *in, SBRData *data, int buf_idx)
+@@ -1913,5 +1931,8 @@
+                               const unsigned int div)
+ {
++#if defined(__riscv) && defined(FFMPEG_MCU_DRM_MONO)
++    const uint32_t cycle_start = ffmpeg_ch32_cycle_now();
++#endif
+     int i, n;
+     const INTFLOAT *sbr_qmf_window = div ? sbr_qmf_window_ds : sbr_qmf_window_us;
+     const int step = 128 >> div;
+@@ -1987,5 +2008,8 @@
+ #endif
+         out += 64 >> div;
+     }
++#if defined(__riscv) && defined(FFMPEG_MCU_DRM_MONO)
++    ffmpeg_ch32_qmf_cycles[1] += (uint32_t)(ffmpeg_ch32_cycle_now() - cycle_start);
++#endif
+ }
+ #endif

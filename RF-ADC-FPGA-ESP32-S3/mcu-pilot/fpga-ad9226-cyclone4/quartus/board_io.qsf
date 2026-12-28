@@ -1,0 +1,57 @@
+# EP4CE6E22 development-board wiring from schematic.pdf.
+#
+# J4 is used as one contiguous interface connector.  Its positions 1..18 map
+# to FPGA package pins 105,106,103,104,100,101,98,99,85,86,77,83,76,28,
+# 30,31,32,33.  Positions 23 and 24 are ground.
+#
+# ADC bus ordering was chosen so a ribbon/adapter PCB can route J4-1 through
+# J4-12 directly as D11 through D0.  This is a proposed external wiring
+# contract, not an assertion about an existing AD9226 daughterboard.
+
+set_location_assignment PIN_105 -to adc_data[11]
+set_location_assignment PIN_106 -to adc_data[10]
+set_location_assignment PIN_103 -to adc_data[9]
+set_location_assignment PIN_104 -to adc_data[8]
+set_location_assignment PIN_100 -to adc_data[7]
+set_location_assignment PIN_101 -to adc_data[6]
+set_location_assignment PIN_98  -to adc_data[5]
+set_location_assignment PIN_99  -to adc_data[4]
+set_location_assignment PIN_85  -to adc_data[3]
+set_location_assignment PIN_86  -to adc_data[2]
+set_location_assignment PIN_77  -to adc_data[1]
+set_location_assignment PIN_83  -to adc_data[0]
+set_location_assignment PIN_76  -to adc_otr
+# PLL1 dedicated positive clock output (J5-11).  Do not move this back to a
+# generic J4 I/O: Quartus correctly warns that ordinary routing adds jitter.
+set_location_assignment PIN_43  -to adc_clk_out
+
+set_location_assignment PIN_30 -to s3_dclk
+set_location_assignment PIN_31 -to s3_data
+set_location_assignment PIN_32 -to s3_cs_n
+set_location_assignment PIN_33 -to clock_locked
+set_location_assignment PIN_34 -to s3_reset_n
+
+# On-board active-low diagnostic LEDs, schematic order LED[4:0].
+set_location_assignment PIN_1  -to status_led_n[4]
+set_location_assignment PIN_2  -to status_led_n[3]
+set_location_assignment PIN_3  -to status_led_n[2]
+set_location_assignment PIN_7  -to status_led_n[1]
+set_location_assignment PIN_11 -to status_led_n[0]
+
+# On-board active-low reset push button with its existing pull-up.
+set_location_assignment PIN_88 -to board_reset_n
+
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_data[*]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_otr
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_clk_out
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_dclk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_data
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_cs_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clock_locked
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to board_reset_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_reset_n
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to s3_reset_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to status_led_n[*]
+
+# Keep the asynchronous board reset out of synchronous timing analysis.
+set_global_assignment -name ENABLE_INIT_DONE_OUTPUT OFF

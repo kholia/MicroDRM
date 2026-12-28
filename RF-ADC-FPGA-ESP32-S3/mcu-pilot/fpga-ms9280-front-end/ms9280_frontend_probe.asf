@@ -1,0 +1,8 @@
+set_instance_assignment -name IO_STANDARD -to adc_clk "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to reset_n "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to adc_data "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to stream_ready "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to stream_valid "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to stream_data "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to sample_24k "3.3-V LVTTL"
+set_instance_assignment -name IO_STANDARD -to sync_metric "3.3-V LVTTL"

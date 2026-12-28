@@ -1,0 +1,2 @@
+# Preserve explicitly staged arithmetic and inferred RAM around native mapping.
+set RETIMING "None"

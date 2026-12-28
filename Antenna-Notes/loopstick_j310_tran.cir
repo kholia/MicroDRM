@@ -1,0 +1,16 @@
+* Loopstick / J310 / ADC - steady-state RF waveform and DC bias
+.include loopstick_j310_core.inc
+.param F_RF=1Meg V_PICKUP=1m
+Vpickup emf 0 SINE(0 {V_PICKUP} {F_RF})
+.step param V_BAT list 3.7 4.0 4.2
+.tran 0 300u 0 10n
+.options plotwinsize=0
+
+* Plot V(loopstick), V(gate), V(source), and V(adc). V(adc,bias) shows the RF alone.
+.meas TRAN drain_dc AVG V(drain) FROM 280u TO 300u
+.meas TRAN source_dc AVG V(source) FROM 280u TO 300u
+.meas TRAN vds_dc AVG V(drain,source) FROM 280u TO 300u
+.meas TRAN adc_dc AVG V(adc) FROM 280u TO 300u
+.meas TRAN loopstick_pp PP V(loopstick) FROM 280u TO 300u
+.meas TRAN adc_pp PP V(adc) FROM 280u TO 300u
+.end

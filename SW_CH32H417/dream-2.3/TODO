@@ -1,0 +1,44 @@
+Goals for this version (2.4 (mjf))
+
+Fixes:
+1. FIXED Update code to deal with several deprecated code and other compilation warnings. Note: Fixed a great deal of this, reducing over 80 compilation warnings to nil in macOS and Linux. Still need to ensure this didn't break anything in Windows.
+
+2. FIXED Fix locking up when station drops out and restarts while using the xHE-AAC codec.
+
+3. FIXED Either the bitrate, vector size, or something is half what it should be at startup, showing as approximately half the spectrum on the display, with audio at a slower speed. iSampleRate was initialising randomly, now set to 48000 if <12000 or >360000.
+
+4. Seems to crash when exiting in AM mode. Note: FIXED most of this, but still crashes occasionally if DRM mode is never shown, especially in Linux.
+
+5. FIXED AM dialog does not correctly show the user-defined Speex setting at startup.
+
+6. FIXED The character set in the Stations dialog did not correctly show the Windows-1250 character set used by Eibi.
+
+7. The Stations dialog saves but does not reload the correct column widths for either DRM or AM on macOS. FIXED most of this, but still does not retain column widths in the event of a crash, which is kind of annoying. Fixed minimum column widths in Linux.
+
+8. FIXED Open File does not correctly open the input source file after selection.
+
+9. Close File does not correctly close the input source file and return to the default input device. Nor does it reset the dialog window title. Fixed some of this, but Linux still has issues returning from pSound.
+
+10. FIXED Eibi supporting data is woefully out of date. Fixed by using 21 July data, but this really should be replaced by parsing the readme.txt file in the next version.
+
+11. The current source for the DRM schedule data is very dated and hasn't been kept up.
+
+12. FIXED Ensure all data initialisation is done at startup (see #3).
+
+13. CONTINUING Look at existing TODOs within the code.
+
+14. FIXED Audio inputs and outputs always seem to list randomly in Settings.
+
+New features:
+1. ADDED Add a tuning offset for DRM use only, to allow the user to tune to an edge instead of the center frequency when using the Stations dialog. Added an offset spinner to the Rig dialog. Offset is also used when tuning and syncing (see #3) in DRM mode.
+
+2. ADDED Add a station name filter to the Stations dialog.
+
+3. ADDED Add the ability to find the currently tuned frequency in the Stations dialog. Added a sync menu item and button that polls the receiver and selects the first visible item in the list with that frequency.
+
+4. Add a quick enable/disable Hamlib to allow for using an alternate tuning application, such as Smart Gnome Control that may be using the same receiver/port.
+
+5. Investigate adding TDFCast, which is used instead of Journaline MM on TDF feeds.
+
+Other:
+1. Port to Qt6, since Qt5 was EOL in May 2025.

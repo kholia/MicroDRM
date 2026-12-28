@@ -1,0 +1,15 @@
+* Loopstick / J310 / ADC - small-signal frequency response
+.include loopstick_j310_core.inc
+Vpickup emf 0 AC 1
+.step param V_BAT list 3.7 4.0 4.2
+.ac dec 3000 10k 10Meg
+.options meascplxfmt=cartesian
+
+* Use mag(V(adc)/V(emf)) for the complete transfer from induced coil EMF.
+* Use dB(V(source)/V(gate)) for the follower transfer alone.
+.meas AC adc_mw_min MIN mag(V(adc)/V(emf)) FROM=530k TO=1700k
+.meas AC adc_mw_max MAX mag(V(adc)/V(emf)) FROM=530k TO=1700k
+.meas AC adc_gain_792kHz FIND mag(V(adc)/V(emf)) AT=792k
+.meas AC adc_gain_1MHz FIND mag(V(adc)/V(emf)) AT=1Meg
+.meas AC follower_gain_1MHz FIND mag(V(source)/V(gate)) AT=1Meg
+.end

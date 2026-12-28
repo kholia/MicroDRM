@@ -1,0 +1,28 @@
+* Loopstick / J310 / ADC - 792 kHz blocker with a weak wanted signal
+.include loopstick_j310_core.inc
+.param WANTED_PEAK=100u
+Bpickup emf 0 V=BLOCKER_PEAK*sin(2*pi*792k*time)+WANTED_PEAK*sin(2*pi*1022k*time)
+.step param R_SOURCE list 270 470 1k
+.step param BLOCKER_PEAK list 0 30m 100m 300m 600m
+.tran 0 2m 0 10n
+.options reltol=1e-5 plotwinsize=0
+
+* Resolve the wanted tone and the blocker second harmonic over a coherent 1 ms.
+BwantSin want_sin 0 V=V(adc,bias)*sin(2*pi*1022k*time)
+BwantCos want_cos 0 V=V(adc,bias)*cos(2*pi*1022k*time)
+BharmSin harm_sin 0 V=V(adc,bias)*sin(2*pi*1584k*time)
+BharmCos harm_cos 0 V=V(adc,bias)*cos(2*pi*1584k*time)
+.save V(adc) V(bias) V(gate) I(Rsource)
++ V(want_sin) V(want_cos) V(harm_sin) V(harm_cos)
+
+.meas TRAN source_current AVG I(Rsource) FROM 1m TO 2m
+.meas TRAN gate_pp PP V(gate) FROM 1m TO 2m
+.meas TRAN adc_min MIN V(adc) FROM 1m TO 2m
+.meas TRAN adc_max MAX V(adc) FROM 1m TO 2m
+.meas TRAN want_i AVG V(want_cos) FROM 1m TO 2m
+.meas TRAN want_q AVG V(want_sin) FROM 1m TO 2m
+.meas TRAN harm_i AVG V(harm_cos) FROM 1m TO 2m
+.meas TRAN harm_q AVG V(harm_sin) FROM 1m TO 2m
+.meas TRAN wanted_rms PARAM sqrt(2*(want_i*want_i+want_q*want_q))
+.meas TRAN harmonic_rms PARAM sqrt(2*(harm_i*harm_i+harm_q*harm_q))
+.end

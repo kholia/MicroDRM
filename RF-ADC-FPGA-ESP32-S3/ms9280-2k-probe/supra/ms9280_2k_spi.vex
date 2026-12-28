@@ -1,0 +1,17 @@
+# AGRV2KL64 reference pin map for a new bench fixture.
+clk PIN_8
+rst PIN_31
+adc_data[0] PIN_20
+adc_data[1] PIN_21
+adc_data[2] PIN_22
+adc_data[3] PIN_23
+adc_data[4] PIN_24
+adc_data[5] PIN_25
+adc_data[6] PIN_26
+adc_data[7] PIN_27
+adc_data[8] PIN_28
+adc_data[9] PIN_29
+adc_otr PIN_30
+spi_ncs PIN_33
+spi_sck PIN_34
+spi_data PIN_35

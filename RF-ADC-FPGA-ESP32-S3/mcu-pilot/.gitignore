@@ -1,0 +1,11 @@
+.cache/
+build/
+third_party/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+
+*.local.defaults
+!partitions.csv
+.idf-build.lock

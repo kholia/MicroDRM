@@ -1,0 +1,2 @@
+# Preserve the explicitly scheduled MAC/divider and inferred memories.
+set RETIMING "None"

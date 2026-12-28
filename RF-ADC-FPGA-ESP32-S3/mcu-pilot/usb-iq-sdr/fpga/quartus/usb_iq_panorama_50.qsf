@@ -1,0 +1,6 @@
+source common.qsf
+source board_io.qsf
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/ad9226_usb_iq_panorama_ep4ce6_50.sv
+set_global_assignment -name TOP_LEVEL_ENTITY ad9226_usb_iq_panorama_ep4ce6_50
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY ../build/panorama-50
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"

@@ -1,0 +1,4 @@
+# Supra's generic ABC retiming pass can split inferred carry chains, which the
+# native AGM router then rejects. The FFT controller is already explicitly
+# pipelined; preserve its arithmetic chains intact.
+set RETIMING "None"

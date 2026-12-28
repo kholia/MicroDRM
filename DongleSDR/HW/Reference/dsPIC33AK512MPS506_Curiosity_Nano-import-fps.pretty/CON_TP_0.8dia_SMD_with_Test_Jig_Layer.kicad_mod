@@ -1,0 +1,105 @@
+(footprint "CON_TP_0.8dia_SMD_with_Test_Jig_Layer"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.049476 0.03859 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "62d7817f-b23d-4c40-b10d-b047ef51bb70")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.05)
+			)
+		)
+	)
+	(property "Value" "Test Point No BOM"
+		(at 10.238013 2.327402 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "682cc038-b602-4f43-b7a2-51cac97de23c")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "a55870b7-d4ef-45a9-9848-7c74a3593ddf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "4bcda6f6-987a-498c-9087-1fbee0a0102a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(sheetname "dsPIC33AK512MPS506_Curiosity_Nano_TopLevel\\S1")
+	(sheetfile "dsPIC33AK512MPS506_Curiosity_Nano_TopLevel\\S1.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8bf4b851-82c7-469a-baaf-3b0085000a03")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2274c494-5d2a-41a8-88a9-fcd56ff6a290")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.675 0.01414 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a9f04b92-ee73-4e81-b7e1-d4fe53e9d99f")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.075)
+			)
+			(justify left)
+		)
+	)
+	(pad "1" smd circle
+		(at 0 0 180)
+		(size 0.8001 0.8001)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin -1)
+		(thermal_bridge_angle 90)
+		(uuid "8111caab-c56d-4f34-947d-0a85e076bfe9")
+	)
+	(embedded_fonts no)
+)

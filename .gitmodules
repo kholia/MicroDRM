@@ -1,0 +1,13 @@
+[submodule "DecDRM"]
+	path = DecDRM
+	url = git@github.com:kholia/DecDRM.git
+[submodule "FFmpeg"]
+	path = FFmpeg
+	url = git@github.com:kholia/FFmpeg.git
+	branch = Better-xHE-AAC-DRM30-Support
+[submodule "AGaMEMnon"]
+	path = AGaMEMnon
+	url = git@github.com:kholia/AGaMEMnon.git
+[submodule "decdrm-upstream"]
+	path = SW_RP2350/decdrm-upstream
+	url = https://github.com/CasualArclamp/DecDRM.git

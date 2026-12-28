@@ -1,0 +1,92 @@
+diff --git a/libavcodec/aac/aacdec_lpd.c b/libavcodec/aac/aacdec_lpd.c
+--- a/libavcodec/aac/aacdec_lpd.c
++++ b/libavcodec/aac/aacdec_lpd.c
+@@ -21,6 +21,7 @@
+ #include "aacdec_lpd_tables.h"
+ #include "aacdec_usac.h"
+ #include "libavcodec/unary.h"
++#include "libavcodec/sinewin.h"
+ 
+ #include <float.h>
+ #include <math.h>
+@@ -1497,4 +1498,29 @@
+ #endif
+ }
+ 
++/* FAC/TCX windows use the same half-sine samples as FFmpeg's existing
++ * transform windows.  Reuse the read-only tables on the MCU rather than
++ * evaluating sinf() for every output sample.  The 768-sample core has a
++ * non-power-of-two FAC and retains the original scalar fallback. */
++static const float *fac_sine_window(int fac_length)
++{
++#if defined(FFMPEG_STM32H743_DRM_MONO)
++    if (fac_length != 128)
++        return NULL;
++#if !CONFIG_HARDCODED_TABLES
++    ff_init_ff_sine_windows(8);
++#endif
++    return ff_sine_256;
++#else
++    return NULL;
++#endif
++}
++
++static av_always_inline float fac_sine_sample(const float *window,
++                                              int index, int fac_length)
++{
++    return window ? window[index] :
++           sinf((index + 0.5f) * ((float)M_PI / (4.0f * fac_length)));
++}
++
+ static void synthesize_fac(AACDecContext *ac, float *dst, float *source,
+@@ -1505,4 +1536,5 @@
+ {
+     float lsp[16], lpc[17], weighted_lpc[17], memory[16] = { 0.0f };
++    const float *window = fac_sine_window(fac_length);
+ 
+     for (int i = 0; i < fac_length / 2; i++) {
+@@ -1535,10 +1567,8 @@
+     }
+     for (int i = 0; i < fac_length; i++) {
+-        const float window0 = sinf((i + 0.5f) *
+-                                   ((float)M_PI / (4.0f * fac_length)));
+-        const float window1 = sinf((fac_length + i + 0.5f) *
+-                                   ((float)M_PI / (4.0f * fac_length)));
++        const float window0 = fac_sine_sample(window, i, fac_length);
++        const float window1 = fac_sine_sample(window, fac_length + i,
++                                               fac_length);
+         const float fac_window0 = window0 *
+-            sinf((2 * fac_length - i - 0.5f) *
+-                 ((float)M_PI / (4.0f * fac_length)));
++            fac_sine_sample(window, 2 * fac_length - i - 1, fac_length);
+         const float fac_window1 = 1.0f - window1 * window1;
+@@ -1560,5 +1590,6 @@
+     float lsp[16], lpc[17];
+     float energy = 0.01f;
+     float gain;
++    const float *fac_window = fac_sine_window(fac_length);
+ 
+     tcx_noise_fill(spectrum, length, ce->ldp.tcx_noise_factor[offset / (2 * fac_length)],
+@@ -1599,10 +1630,9 @@
+     }
+ 
+     for (int i = 0; i < 2 * fac_length; i++) {
+-        const float window = sinf((i + 0.5f) *
+-                                  ((float)M_PI / (4.0f * fac_length)));
++        const float window = fac_sine_sample(fac_window, i, fac_length);
+         expanded[i] *= window;
+         if (previous_mode > 0) {
+-            const float reverse_window = sinf((2 * fac_length - i - 0.5f) *
+-                                              ((float)M_PI / (4.0f * fac_length)));
++            const float reverse_window = fac_sine_sample(
++                fac_window, 2 * fac_length - i - 1, fac_length);
+             expanded[i] += overlap[i + 1] * reverse_window;
+@@ -1612,6 +1642,6 @@
+     memcpy(overlap, expanded + length - 1,
+            (2 * fac_length + 1) * sizeof(*overlap));
+     for (int i = 0; i < 2 * fac_length; i++) {
+-        const float window = sinf((2 * fac_length - i - 0.5f) *
+-                                  ((float)M_PI / (4.0f * fac_length)));
++        const float window = fac_sine_sample(fac_window,
++                                             2 * fac_length - i - 1, fac_length);
+         expanded[length + i] *= window;

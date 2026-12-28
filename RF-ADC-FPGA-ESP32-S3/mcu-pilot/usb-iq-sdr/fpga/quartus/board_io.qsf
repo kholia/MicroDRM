@@ -1,0 +1,49 @@
+# Direct one-to-one placement for the actual AD9226 module header.
+set_location_assignment PIN_105 -to adc_data[0]
+set_location_assignment PIN_103 -to adc_data[2]
+set_location_assignment PIN_104 -to adc_data[1]
+set_location_assignment PIN_100 -to adc_data[4]
+set_location_assignment PIN_101 -to adc_data[3]
+set_location_assignment PIN_98  -to adc_data[6]
+set_location_assignment PIN_99  -to adc_data[5]
+set_location_assignment PIN_85  -to adc_data[8]
+set_location_assignment PIN_86  -to adc_data[7]
+set_location_assignment PIN_77  -to adc_data[10]
+set_location_assignment PIN_83  -to adc_data[9]
+set_location_assignment PIN_28  -to adc_data[11]
+set_location_assignment PIN_76  -to adc_otr
+set_location_assignment PIN_106 -to adc_clk_out
+
+# The module hard-grounds these positions.  Keep them explicit FPGA inputs so
+# a future fit can never silently allocate an output onto either pin.
+set_location_assignment PIN_30 -to adc_ground_guard[0]
+set_location_assignment PIN_31 -to adc_ground_guard[1]
+
+# Standalone I2S IQ transport, relocated clear of the module ground pins.
+set_location_assignment PIN_39 -to s3_bclk
+set_location_assignment PIN_38 -to s3_data
+set_location_assignment PIN_42 -to s3_ws
+set_location_assignment PIN_43 -to clock_locked
+set_location_assignment PIN_44 -to tune_uart_rx
+
+set_location_assignment PIN_1  -to status_led_n[4]
+set_location_assignment PIN_2  -to status_led_n[3]
+set_location_assignment PIN_3  -to status_led_n[2]
+set_location_assignment PIN_7  -to status_led_n[1]
+set_location_assignment PIN_11 -to status_led_n[0]
+set_location_assignment PIN_88 -to board_reset_n
+set_location_assignment PIN_24 -to ref_clk
+
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_data[*]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_otr
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_clk_out
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to adc_ground_guard[*]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_bclk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_data
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to s3_ws
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clock_locked
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to tune_uart_rx
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to board_reset_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to status_led_n[*]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to ref_clk
+set_global_assignment -name ENABLE_INIT_DONE_OUTPUT OFF

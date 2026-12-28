@@ -1,0 +1,15 @@
+*.cs8
+*.bin
+*.raw
+*.sizes
+*.iq192
+*.wav
+!.gitignore
+!pune_xhe_32k.raw
+!pune_xhe_32k.sizes
+
+!fmgold_xhe_modeb_9khz_48k.cs8
+!sintel_24kbps.raw
+!sintel_24kbps.sizes
+!spyserver-778k.iq192
+!spyserver_778k_48k.cs8

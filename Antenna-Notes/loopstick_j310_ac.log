@@ -1,0 +1,54 @@
+LTspice 26.0.2 for MacOS
+Circuit: /Users/dkholia/repos/MicroDRM/Antenna-Notes/loopstick_j310_ac.cir
+Start Time: Sun Dec  6 16:49:34 2026
+Options:meascplxfmt=cartesian
+
+.step v_bat=3.7
+solver = Normal
+Maximum thread count: 14
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_bat=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step v_bat=4.2
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.207 seconds.
+
+Files loaded:
+/Users/dkholia/repos/MicroDRM/Antenna-Notes/loopstick_j310_ac.cir
+/Users/dkholia/repos/MicroDRM/Antenna-Notes/loopstick_j310_core.inc
+
+
+Measurement: adc_mw_min
+  step	MIN(mag(V(adc)/V(emf)) )	FROM	TO
+     1	(0.856903688957,0)	530000	1700000
+     2	(0.857060726624,0)	530000	1700000
+     3	(0.857174531241,0)	530000	1700000
+
+Measurement: adc_mw_max
+  step	MAX(mag(V(adc)/V(emf)) )	FROM	TO
+     1	(0.991421693473,0)	530000	1700000
+     2	(0.987777560649,0)	530000	1700000
+     3	(0.985552079336,0)	530000	1700000
+
+Measurement: adc_gain_792khz
+  step	mag(V(adc)/V(emf)) 	at
+     1	(0.872622485504,0)	792000
+     2	(0.87238688365,0)	792000
+     3	(0.872257768155,0)	792000
+
+Measurement: adc_gain_1mhz
+  step	mag(V(adc)/V(emf)) 	at
+     1	(0.890195169507,0)	1000000
+     2	(0.889504399371,0)	1000000
+     3	(0.889094090922,0)	1000000
+
+Measurement: follower_gain_1mhz
+  step	mag(V(source)/V(gate)) 	at
+     1	(0.848450603437,0)	1000000
+     2	(0.848834957661,0)	1000000
+     3	(0.849089595739,0)	1000000

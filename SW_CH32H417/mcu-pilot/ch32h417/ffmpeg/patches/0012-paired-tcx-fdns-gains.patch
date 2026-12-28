@@ -1,0 +1,62 @@
+--- a/libavcodec/aac/aacdec_lpd.c
++++ b/libavcodec/aac/aacdec_lpd.c
+@@ -1323,6 +1323,46 @@
+     }
+ }
+ 
++#if defined(FFMPEG_MCU_FAST_FDNS) && defined(FFMPEG_MCU_PAIRED_FDNS)
++/* Both TCX gain curves use the same bin angles and complex powers. Evaluate
++ * their independent LPC responses together, retaining each accumulation's
++ * original order while halving the trigonometry and power recurrence. */
++static void lsp_pair_to_fdns_gains(const float old_lsp[16],
++                                  const float new_lsp[16],
++                                  float old_gain[64], float new_gain[64], int count)
++{
++    float old_lpc[17], new_lpc[17];
++    float weight = 1.0f;
++    lsp_to_lpc(old_lsp, old_lpc);
++    lsp_to_lpc(new_lsp, new_lpc);
++    for (int i = 1; i < 17; i++) {
++        weight *= 0.92f;
++        old_lpc[i] *= weight;
++        new_lpc[i] *= weight;
++    }
++    for (int bin = 0; bin < count; bin++) {
++        const float angle = (float)M_PI * (bin + 0.5f) / count;
++        float step_sine, step_cosine;
++        float sine = 0.0f, cosine = 1.0f;
++        float old_real = 0.0f, old_imaginary = 0.0f;
++        float new_real = 0.0f, new_imaginary = 0.0f;
++        __builtin_sincosf(angle, &step_sine, &step_cosine);
++        for (int i = 0; i < 17; i++) {
++            const float next_cosine = cosine * step_cosine - sine * step_sine;
++            const float next_sine = sine * step_cosine + cosine * step_sine;
++            old_real += old_lpc[i] * cosine;
++            old_imaginary -= old_lpc[i] * sine;
++            new_real += new_lpc[i] * cosine;
++            new_imaginary -= new_lpc[i] * sine;
++            cosine = next_cosine;
++            sine = next_sine;
++        }
++        old_gain[bin] = 1.0f / (sqrtf(old_real * old_real + old_imaginary * old_imaginary) + FLT_EPSILON);
++        new_gain[bin] = 1.0f / (sqrtf(new_real * new_real + new_imaginary * new_imaginary) + FLT_EPSILON);
++    }
++}
++#endif
++
+ static void tcx_noise_shape(float *spectrum, float *shaped, int length,
+                             int bands,
+                             const float old_lsf[16], const float new_lsf[16])
+@@ -1341,8 +1381,12 @@
+         midpoint_lsp[i] = old_lsp[i] * (1.0f - new_weight) +
+                           new_lsp[i] * new_weight;
+     }
++#if defined(FFMPEG_MCU_FAST_FDNS) && defined(FFMPEG_MCU_PAIRED_FDNS)
++    lsp_pair_to_fdns_gains(midpoint_lsp, new_lsp, old_gain, new_gain, bands);
++#else
+     lsp_to_fdns_gains(midpoint_lsp, old_gain, bands);
+     lsp_to_fdns_gains(new_lsp, new_gain, bands);
++#endif
+     for (int i = 0; i < length; i++) {
+         const int band = i / bins_per_band;
+         const float denominator = old_gain[band] + new_gain[band];

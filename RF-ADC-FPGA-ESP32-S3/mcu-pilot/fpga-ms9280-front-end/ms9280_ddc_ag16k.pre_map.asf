@@ -1,0 +1,2 @@
+# Preserve the explicit CORDIC/CIC pipeline and hard-multiplier boundaries.
+set RETIMING "None"

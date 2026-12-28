@@ -1,0 +1,6974 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6")
+	(paper "A3")
+	(title_block
+		(title "DongleSDR-v2")
+		(rev "1.5")
+		(comment 1 "Core2350B2 medium-wave SDR with selectable 5 V SMA bias")
+	)
+	(lib_symbols
+		(symbol "DongleSDR-v2:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.6 0)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.6 -1.45) (xy -0.6 1.45)
+					)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.6 -1.45) (xy 0.6 1.45)
+					)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.6 0)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:Core2350B2"
+			(pin_names
+				(offset 0.76)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Core2350B2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Core2350B2_0_1"
+				(rectangle
+					(start -21.59 63.5)
+					(end 21.59 -63.5)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Core2350B2_1_1"
+				(pin power_in line
+					(at -25.4 -45.72 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 11.43 0)
+					(length 3.81)
+					(name "GPIO0"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.2"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 8.89 0)
+					(length 3.81)
+					(name "GPIO2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.3"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 6.35 0)
+					(length 3.81)
+					(name "GPIO1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.4"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 3.81 0)
+					(length 3.81)
+					(name "GPIO4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.5"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 1.27 0)
+					(length 3.81)
+					(name "GPIO3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.6"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -1.27 0)
+					(length 3.81)
+					(name "GPIO6"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.7"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -3.81 0)
+					(length 3.81)
+					(name "GPIO5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.8"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -6.35 0)
+					(length 3.81)
+					(name "GPIO8"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.9"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -8.89 0)
+					(length 3.81)
+					(name "GPIO7"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.10"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -11.43 0)
+					(length 3.81)
+					(name "GPIO10"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.11"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -13.97 0)
+					(length 3.81)
+					(name "GPIO9"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.12"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -16.51 0)
+					(length 3.81)
+					(name "GPIO12"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.13"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -19.05 0)
+					(length 3.81)
+					(name "GPIO11"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.14"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -21.59 0)
+					(length 3.81)
+					(name "GPIO14"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.15"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -24.13 0)
+					(length 3.81)
+					(name "GPIO13"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P1.16"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 -48.26 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -26.67 0)
+					(length 3.81)
+					(name "GPIO45"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.2"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -29.21 0)
+					(length 3.81)
+					(name "GPIO47"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.3"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -31.75 0)
+					(length 3.81)
+					(name "GPIO46"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.4"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 27.94 0)
+					(length 3.81)
+					(name "BOOTSEL"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.5"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -34.29 0)
+					(length 3.81)
+					(name "SWDIO"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.6"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 38.1 0)
+					(length 3.81)
+					(name "USB_DM"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.7"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 -50.8 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.8"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 43.18 0)
+					(length 3.81)
+					(name "USB_DP"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.9"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -36.83 0)
+					(length 3.81)
+					(name "SWCLK"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.10"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 20.32 0)
+					(length 3.81)
+					(name "RUN"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.11"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -25.4 -39.37 0)
+					(length 3.81)
+					(name "ADC_VREF"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.12"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 20.32 180)
+					(length 3.81)
+					(name "3V3_EN"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.13"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 -53.34 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.14"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 55.88 0)
+					(length 3.81)
+					(name "VBUS"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.15"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 25.4 58.42 180)
+					(length 3.81)
+					(name "3V3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P2.16"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 -55.88 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 17.78 180)
+					(length 3.81)
+					(name "GPIO15"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.2"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 15.24 180)
+					(length 3.81)
+					(name "GPIO17"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.3"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 12.7 180)
+					(length 3.81)
+					(name "GPIO16"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.4"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 10.16 180)
+					(length 3.81)
+					(name "GPIO19"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.5"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 7.62 180)
+					(length 3.81)
+					(name "GPIO18"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.6"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 5.08 180)
+					(length 3.81)
+					(name "GPIO21"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.7"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 2.54 180)
+					(length 3.81)
+					(name "GPIO20"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.8"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 3.81)
+					(name "GPIO23"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.9"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -2.54 180)
+					(length 3.81)
+					(name "GPIO22"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.10"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -5.08 180)
+					(length 3.81)
+					(name "GPIO25"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.11"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -7.62 180)
+					(length 3.81)
+					(name "GPIO24"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.12"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -10.16 180)
+					(length 3.81)
+					(name "GPIO27"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.13"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -12.7 180)
+					(length 3.81)
+					(name "GPIO26"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.14"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -15.24 180)
+					(length 3.81)
+					(name "GPIO29"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.15"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -17.78 180)
+					(length 3.81)
+					(name "GPIO28"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P3.16"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 -58.42 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -20.32 180)
+					(length 3.81)
+					(name "GPIO30"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.2"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -22.86 180)
+					(length 3.81)
+					(name "GPIO32"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.3"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -25.4 180)
+					(length 3.81)
+					(name "GPIO31"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.4"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -27.94 180)
+					(length 3.81)
+					(name "GPIO34"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.5"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -30.48 180)
+					(length 3.81)
+					(name "GPIO33"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.6"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -33.02 180)
+					(length 3.81)
+					(name "GPIO36"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.7"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -35.56 180)
+					(length 3.81)
+					(name "GPIO35"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.8"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -38.1 180)
+					(length 3.81)
+					(name "GPIO38"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.9"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -40.64 180)
+					(length 3.81)
+					(name "GPIO37"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.10"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -43.18 180)
+					(length 3.81)
+					(name "GPIO40"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.11"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -45.72 180)
+					(length 3.81)
+					(name "GPIO39"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.12"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 43.18 180)
+					(length 3.81)
+					(name "GPIO42_/_ADC2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.13"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -48.26 180)
+					(length 3.81)
+					(name "GPIO41"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.14"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -50.8 180)
+					(length 3.81)
+					(name "GPIO44"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.15"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -53.34 180)
+					(length 3.81)
+					(name "GPIO43"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "P4.16"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:FB"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "FB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FB_0_1"
+				(rectangle
+					(start -2.54 1)
+					(end 2.54 -1)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "FB_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:JumperNO"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "JumperNO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "JumperNO_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.48 0)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.8 0)
+					(radius 0.68)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.8 0)
+					(radius 0.68)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.48 0)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "JumperNO_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(rectangle
+					(start -2.54 1)
+					(end 2.54 -1)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:Polyfuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Polyfuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_0_1"
+				(rectangle
+					(start -2.54 0.762)
+					(end 2.54 -0.762)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.524) (xy -1.524 -1.524) (xy 1.524 1.524) (xy 2.54 1.524)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -2.54 1)
+					(end 2.54 -1)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:SMA"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "SMA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMA_0_1"
+				(rectangle
+					(start -12.7 2.54)
+					(end 12.7 -2.54)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SMA_1_1"
+				(pin passive line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name "RF"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.85 0.85)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Schottky_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.75 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.79 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Schottky_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:SupplyFlag"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "SupplyFlag"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SupplyFlag_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54) (xy -1.27 3.3) (xy 0 4.1) (xy 1.27 3.3) (xy 0 2.54)
+					)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SupplyFlag_1_1"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "PWR"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:TP"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "TP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TP_1_1"
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.27)
+					(name "TP"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DongleSDR-v2:USB"
+			(pin_names
+				(offset 0.76)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "USB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_0_1"
+				(rectangle
+					(start -11.43 25.4)
+					(end 11.43 -25.4)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "USB_1_1"
+				(pin passive line
+					(at 0 -27.94 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 17.78 180)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -7.62 180)
+					(length 2.54)
+					(name "CC1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 5.08 180)
+					(length 2.54)
+					(name "D+"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 0 180)
+					(length 2.54)
+					(name "D−"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -17.78 180)
+					(length 2.54)
+					(name "SBU"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 17.78 180)
+					(length 2.54)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 17.78 180)
+					(length 2.54)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -12.7 180)
+					(length 2.54)
+					(name "CC2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 5.08 180)
+					(length 2.54)
+					(hide yes)
+					(name "D+"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "D−"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -22.86 180)
+					(length 2.54)
+					(name "SBU"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 17.78 180)
+					(length 2.54)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 0.82 0.82)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "SMA bias tee supply"
+		(exclude_from_sim no)
+		(at 264.16 21.59 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "5b256d01-887b-5e68-b6ff-972cb66aa0dc")
+	)
+	(text "USB-C and VBUS filter"
+		(exclude_from_sim no)
+		(at 46.99 21.59 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "bf5c6fb3-59cc-5463-9a77-01249af2122e")
+	)
+	(text "50 Ω RF input and ADC bias"
+		(exclude_from_sim no)
+		(at 316.23 179.07 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "dcd6d5c0-3ad8-5e80-86fe-ae09abb32449")
+	)
+	(junction
+		(at 154.94 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0019cb0b-a9d6-5317-8ac7-cb82693bca4f")
+	)
+	(junction
+		(at 262.89 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0991703d-1ef2-5e26-8d7e-a5e178b28542")
+	)
+	(junction
+		(at 284.48 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e6125dd-6956-54a5-a683-caedb5f99783")
+	)
+	(junction
+		(at 262.89 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3747a3a5-8f41-517b-8779-8746e7cb0bdd")
+	)
+	(junction
+		(at 332.74 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3eefb48d-6786-5295-811b-9d6606893e3c")
+	)
+	(junction
+		(at 284.48 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "432dc2a6-b10e-5b24-855e-f49e82977637")
+	)
+	(junction
+		(at 250.19 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ab188eb-e762-51f1-8675-fae4ab40eac0")
+	)
+	(junction
+		(at 232.41 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4da9a16a-920c-5811-bc46-58add3dc25cd")
+	)
+	(junction
+		(at 76.2 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50609408-2f99-5667-8bc8-7d7ffa9144d2")
+	)
+	(junction
+		(at 309.88 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "577075e8-535c-5015-86f7-b1a934102dec")
+	)
+	(junction
+		(at 161.29 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59aade7c-5737-5ab0-935e-baa3a71dd7f7")
+	)
+	(junction
+		(at 95.25 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f06a2fa-124d-5491-afcf-3702221aabee")
+	)
+	(junction
+		(at 287.02 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5fa18998-0bc0-5ccb-8b0f-553517e5701c")
+	)
+	(junction
+		(at 161.29 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6204f411-76f6-59c5-a00a-81ab35a92961")
+	)
+	(junction
+		(at 161.29 198.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a934bb4-8383-5a2f-acbd-6b3d86ad5c00")
+	)
+	(junction
+		(at 363.22 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fea519b-b1f3-5ec3-8f38-9df726d42f06")
+	)
+	(junction
+		(at 332.74 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76025ab3-e2d3-57cf-99be-9a5237df52f8")
+	)
+	(junction
+		(at 133.35 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92f2eba6-2f95-5e5e-81af-2dc3698c39b1")
+	)
+	(junction
+		(at 161.29 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ca2df3b-93d1-5545-9e17-e49c69a75250")
+	)
+	(junction
+		(at 161.29 194.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c715ec89-7143-5d3a-9501-c6f1bd8a9f43")
+	)
+	(junction
+		(at 82.55 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d16fd21a-a5e4-5dda-9a47-360d86471339")
+	)
+	(junction
+		(at 287.02 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d26a51ee-918c-58fb-8bcb-d8fcde25960c")
+	)
+	(junction
+		(at 82.55 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2bb7dd2-b442-5ded-9b8f-b98012be74f7")
+	)
+	(junction
+		(at 297.18 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d655279b-61c2-50fb-80fa-dded9ba04d39")
+	)
+	(junction
+		(at 118.11 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb5433a1-25ac-50d6-9597-4921eb5a6bca")
+	)
+	(junction
+		(at 311.15 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd03a2c6-da2a-57c7-a2c0-938068cdab86")
+	)
+	(junction
+		(at 161.29 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffa79cca-1b8c-5d6c-b0d1-6d14739f5619")
+	)
+	(no_connect
+		(at 171.45 146.05)
+		(uuid "059c445f-2731-537d-b4e5-8522b357acaf")
+	)
+	(no_connect
+		(at 171.45 133.35)
+		(uuid "05cb959e-3429-52b3-a33d-f964ce497d55")
+	)
+	(no_connect
+		(at 222.25 144.78)
+		(uuid "05ed895c-4f85-569e-a67e-1457e2355dd6")
+	)
+	(no_connect
+		(at 171.45 166.37)
+		(uuid "07bd2013-92c5-568b-a215-8397e5beb27e")
+	)
+	(no_connect
+		(at 171.45 158.75)
+		(uuid "0b712366-6a8e-570c-932a-8d7e0f3b550b")
+	)
+	(no_connect
+		(at 222.25 147.32)
+		(uuid "0d446d94-ca2b-569a-b630-00bf5313b732")
+	)
+	(no_connect
+		(at 222.25 137.16)
+		(uuid "0ef275c5-6008-518d-a1af-294d3504ef8e")
+	)
+	(no_connect
+		(at 171.45 138.43)
+		(uuid "12bf2108-0520-5671-8694-0dd296af8851")
+	)
+	(no_connect
+		(at 68.58 119.38)
+		(uuid "1ac1e521-0165-53cb-a933-925054bb56b5")
+	)
+	(no_connect
+		(at 222.25 154.94)
+		(uuid "23edbb75-eb33-5b40-a2fe-d7e73170638e")
+	)
+	(no_connect
+		(at 171.45 163.83)
+		(uuid "26c6ab4d-d419-500b-8f7c-8d8587bf1f08")
+	)
+	(no_connect
+		(at 171.45 161.29)
+		(uuid "27e6d8d7-19ff-5eec-896d-1a3016c1d98a")
+	)
+	(no_connect
+		(at 222.25 187.96)
+		(uuid "2a5308d1-caa6-5e93-9f3f-4b2dfe3f1a11")
+	)
+	(no_connect
+		(at 171.45 135.89)
+		(uuid "2b00a1a6-2ad7-5b06-a3dd-797e46a4eea2")
+	)
+	(no_connect
+		(at 171.45 128.27)
+		(uuid "31943a56-15de-5f87-a4c6-dee54ed2a658")
+	)
+	(no_connect
+		(at 171.45 130.81)
+		(uuid "347f0bde-474b-574b-a14b-4a99c86bbf12")
+	)
+	(no_connect
+		(at 222.25 152.4)
+		(uuid "41c87372-6dd8-5dc7-ab06-6a22b8641c83")
+	)
+	(no_connect
+		(at 222.25 124.46)
+		(uuid "462fdd40-7f38-5307-8eb2-547e1943ec06")
+	)
+	(no_connect
+		(at 222.25 162.56)
+		(uuid "5053af5c-ee81-5dba-aabc-e5f4769ca719")
+	)
+	(no_connect
+		(at 222.25 139.7)
+		(uuid "533e22d4-3ae7-5c2e-9ab1-750b1462c62d")
+	)
+	(no_connect
+		(at 171.45 153.67)
+		(uuid "6149852c-1863-56b6-ad3a-fe19d3a846f8")
+	)
+	(no_connect
+		(at 222.25 127)
+		(uuid "656699c8-de46-5ae4-83c0-8ffca5e28d76")
+	)
+	(no_connect
+		(at 222.25 182.88)
+		(uuid "6a5a19b0-6cff-5731-8572-8e3577fed196")
+	)
+	(no_connect
+		(at 222.25 142.24)
+		(uuid "6f83d654-daf7-552b-8171-ee9b120c49e2")
+	)
+	(no_connect
+		(at 222.25 132.08)
+		(uuid "715d5616-a0d7-5774-9aa1-06444552853c")
+	)
+	(no_connect
+		(at 171.45 179.07)
+		(uuid "79926783-6014-5d59-b9e2-b0a47c74b92d")
+	)
+	(no_connect
+		(at 222.25 170.18)
+		(uuid "7c6096e8-9d60-5b9f-946f-dbab6acc44f7")
+	)
+	(no_connect
+		(at 222.25 121.92)
+		(uuid "838d147c-6ad8-5741-b0db-e4ce57ffacf1")
+	)
+	(no_connect
+		(at 222.25 149.86)
+		(uuid "89f29987-c67e-5006-9a39-fe2c6ee4c591")
+	)
+	(no_connect
+		(at 222.25 185.42)
+		(uuid "8cbb729f-f14a-506c-91cc-06613621661e")
+	)
+	(no_connect
+		(at 222.25 175.26)
+		(uuid "8d3e7a9b-f3af-5eeb-b34b-04d134ed22b5")
+	)
+	(no_connect
+		(at 171.45 151.13)
+		(uuid "94d97e08-54af-5e59-84a0-0c93fba26971")
+	)
+	(no_connect
+		(at 222.25 190.5)
+		(uuid "9514526f-1233-57e2-b27e-297008644527")
+	)
+	(no_connect
+		(at 222.25 167.64)
+		(uuid "a74b8309-806e-50fd-be44-8e280a1e4bfc")
+	)
+	(no_connect
+		(at 222.25 180.34)
+		(uuid "a7aa2631-3aaa-5e16-9ca1-936525f384c9")
+	)
+	(no_connect
+		(at 222.25 193.04)
+		(uuid "a98f50b5-4402-5db9-873a-f019fd6f4be3")
+	)
+	(no_connect
+		(at 171.45 140.97)
+		(uuid "ad8d8a1d-b722-5fd8-adb3-8220de26f532")
+	)
+	(no_connect
+		(at 171.45 176.53)
+		(uuid "b18f9391-36c2-5d97-860e-429062bcc299")
+	)
+	(no_connect
+		(at 171.45 168.91)
+		(uuid "b1b9a3d6-77d3-5ee1-87ae-2126c9080636")
+	)
+	(no_connect
+		(at 68.58 124.46)
+		(uuid "b9e111c7-c449-594e-b685-038f522c637f")
+	)
+	(no_connect
+		(at 171.45 171.45)
+		(uuid "bba55808-797a-5db3-9709-9b0d91b3b8e8")
+	)
+	(no_connect
+		(at 222.25 172.72)
+		(uuid "c4c7ada4-69aa-51b8-a61d-5c4ea41d4820")
+	)
+	(no_connect
+		(at 222.25 119.38)
+		(uuid "c6d59f6e-09c7-5448-bd66-a6327cc8d01c")
+	)
+	(no_connect
+		(at 171.45 173.99)
+		(uuid "d21ce1e8-8ca7-5c76-af77-8ddb51dab4df")
+	)
+	(no_connect
+		(at 222.25 129.54)
+		(uuid "d6c6fa07-2def-5874-8b04-d397f5a83f93")
+	)
+	(no_connect
+		(at 171.45 143.51)
+		(uuid "e0fb00be-4e9b-5559-a310-ebd8556d0169")
+	)
+	(no_connect
+		(at 171.45 148.59)
+		(uuid "e98f4e87-a990-5d94-af13-6f9aa265fcd8")
+	)
+	(no_connect
+		(at 171.45 156.21)
+		(uuid "eb27ff0a-da2f-5e7a-b468-449c984db475")
+	)
+	(no_connect
+		(at 222.25 165.1)
+		(uuid "ec519029-bffa-58d2-93f1-1e8a97783f1b")
+	)
+	(no_connect
+		(at 222.25 177.8)
+		(uuid "ec6a3640-4cb6-5a50-9b38-a8a865bc0945")
+	)
+	(no_connect
+		(at 222.25 134.62)
+		(uuid "ee27ea82-713b-5305-b4fb-6dbc9e52a9fb")
+	)
+	(no_connect
+		(at 222.25 160.02)
+		(uuid "ee457034-2e9d-5322-be89-ad50aaf90af9")
+	)
+	(no_connect
+		(at 171.45 119.38)
+		(uuid "fa29c045-ecf9-44a4-aa0e-dec105ae8873")
+	)
+	(no_connect
+		(at 222.25 157.48)
+		(uuid "fb983738-f578-5ef6-b1de-7c0fad545262")
+	)
+	(wire
+		(pts
+			(xy 133.35 34.29) (xy 133.35 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e77bb4-9643-57df-914a-952ffd9285f5")
+	)
+	(wire
+		(pts
+			(xy 332.74 96.52) (xy 332.74 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "074820e8-8e46-5349-9e2b-124a556ddf6d")
+	)
+	(wire
+		(pts
+			(xy 154.94 83.82) (xy 171.45 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09166ed6-5484-5329-8bb1-7ed7d2130ce7")
+	)
+	(wire
+		(pts
+			(xy 284.48 132.08) (xy 287.02 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d07cdb2-2365-561c-9045-c87da1b753e9")
+	)
+	(wire
+		(pts
+			(xy 232.41 96.52) (xy 232.41 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f7d0089-b639-5af9-bbdb-87c1ea078670")
+	)
+	(wire
+		(pts
+			(xy 161.29 198.12) (xy 171.45 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11df2529-eb78-5b26-be4c-9d7a58fc01e4")
+	)
+	(wire
+		(pts
+			(xy 68.58 96.52) (xy 171.45 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13efeb97-c88d-5ed8-aa53-c4773363b3f4")
+	)
+	(wire
+		(pts
+			(xy 363.22 40.64) (xy 363.22 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16199cd1-3c4d-5727-b65a-a04df79843ad")
+	)
+	(wire
+		(pts
+			(xy 110.49 138.43) (xy 110.49 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16894df6-ac83-5f10-90cd-1d5d96a46ea3")
+	)
+	(wire
+		(pts
+			(xy 161.29 195.58) (xy 171.45 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23d23e31-0b1c-5d16-99a2-292962a63ea5")
+	)
+	(wire
+		(pts
+			(xy 265.43 40.64) (xy 297.18 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2605d812-fde0-5996-9de2-68ac2a7c5f9e")
+	)
+	(wire
+		(pts
+			(xy 76.2 34.29) (xy 76.2 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26ae6e6a-fe28-5d97-bcb3-ded06c7aec90")
+	)
+	(wire
+		(pts
+			(xy 95.25 137.16) (xy 95.25 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c877142-d571-51b5-99e6-b9a3500adfeb")
+	)
+	(wire
+		(pts
+			(xy 54.61 144.78) (xy 82.55 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31eff20d-57a3-53d8-bf23-531b3cba0963")
+	)
+	(wire
+		(pts
+			(xy 316.23 96.52) (xy 332.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "324eaea6-b1e9-5c4f-9fec-eaff1c86e42c")
+	)
+	(wire
+		(pts
+			(xy 355.6 96.52) (xy 363.22 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "340a73c5-3f97-5c1c-b3b3-ed74b7acf008")
+	)
+	(wire
+		(pts
+			(xy 309.88 40.64) (xy 325.12 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "367976ff-59a7-579b-abf2-36c99d645352")
+	)
+	(wire
+		(pts
+			(xy 311.15 168.91) (xy 332.74 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "383e4dbd-e704-5a2d-a6b5-5f4624aab78b")
+	)
+	(wire
+		(pts
+			(xy 309.88 57.15) (xy 309.88 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f8cca4e-9d6e-5d6f-b9c9-2ff3a858a6c7")
+	)
+	(wire
+		(pts
+			(xy 229.87 66.04) (xy 250.19 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40eae6e7-3e8d-5a84-b3be-249211ab38fa")
+	)
+	(wire
+		(pts
+			(xy 332.74 96.52) (xy 345.44 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aca3bc9-824f-5bb8-9270-10e4c24b9d85")
+	)
+	(wire
+		(pts
+			(xy 160.02 111.76) (xy 160.02 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c1c4f1f-525e-5536-a18a-0889a7fd1b42")
+	)
+	(wire
+		(pts
+			(xy 118.11 40.64) (xy 133.35 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c74171f-93f2-541f-8f64-d4cc8bb21231")
+	)
+	(wire
+		(pts
+			(xy 133.35 40.64) (xy 154.94 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ecec925-7380-50b2-9464-40cabc567cbd")
+	)
+	(wire
+		(pts
+			(xy 161.29 193.04) (xy 161.29 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ab63867-6da3-58d8-9ad9-ea28669919c5")
+	)
+	(wire
+		(pts
+			(xy 262.89 132.08) (xy 284.48 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d284d26-1487-5847-9273-40be33eb6d50")
+	)
+	(wire
+		(pts
+			(xy 222.25 81.28) (xy 229.87 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e16c913-762b-5f2f-9911-70cc7ccd9caa")
+	)
+	(wire
+		(pts
+			(xy 297.18 40.64) (xy 297.18 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e3e7b85-c1f5-5584-9fda-255d1317953a")
+	)
+	(wire
+		(pts
+			(xy 297.18 57.15) (xy 297.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d0b734-0966-5024-a488-1411ac6845ed")
+	)
+	(wire
+		(pts
+			(xy 287.02 132.08) (xy 287.02 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61d437e1-5e00-546a-bab3-7098f343014c")
+	)
+	(wire
+		(pts
+			(xy 250.19 83.82) (xy 250.19 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641c7dd0-43e5-5c79-8d84-048fbde736ee")
+	)
+	(wire
+		(pts
+			(xy 284.48 96.52) (xy 284.48 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64755774-281e-5380-8f50-7f0821b313c7")
+	)
+	(wire
+		(pts
+			(xy 82.55 114.3) (xy 82.55 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66b4f021-dd0c-5a6b-b280-fb0844de763a")
+	)
+	(wire
+		(pts
+			(xy 154.94 40.64) (xy 255.27 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69660bee-8d8e-526e-a981-8691027466b6")
+	)
+	(wire
+		(pts
+			(xy 250.19 66.04) (xy 262.89 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5992e5-113a-5549-b908-58bb2a2a9fda")
+	)
+	(wire
+		(pts
+			(xy 68.58 114.3) (xy 82.55 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a82d3dd-44fa-5947-bd7e-9a716a69ab81")
+	)
+	(wire
+		(pts
+			(xy 68.58 109.22) (xy 95.25 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e422d65-0411-519b-899e-e653e0a1bfa8")
+	)
+	(wire
+		(pts
+			(xy 82.55 72.39) (xy 118.11 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fffd6a5-514f-5e21-a0b5-fd9622da51c5")
+	)
+	(wire
+		(pts
+			(xy 284.48 96.52) (xy 306.07 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70f598e2-abae-5ba2-ae4a-2827cb2f8a56")
+	)
+	(wire
+		(pts
+			(xy 401.32 96.52) (xy 401.32 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "718f7e6e-58a1-5969-a451-cc06d88fa8e6")
+	)
+	(wire
+		(pts
+			(xy 82.55 40.64) (xy 90.17 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e825819-394e-5f40-9f02-ae900f6f03a8")
+	)
+	(wire
+		(pts
+			(xy 161.29 190.5) (xy 171.45 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8305bc81-5673-5e7e-9c8d-cfde0d31ab66")
+	)
+	(wire
+		(pts
+			(xy 161.29 185.42) (xy 171.45 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83e8c5ac-e5bc-5105-948b-543fd76e0770")
+	)
+	(wire
+		(pts
+			(xy 232.41 128.27) (xy 232.41 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "852550dd-ab3c-5bb0-b175-e40f87a60b77")
+	)
+	(wire
+		(pts
+			(xy 76.2 40.64) (xy 76.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85d60173-629a-5c58-9c29-7de763d1a2d9")
+	)
+	(wire
+		(pts
+			(xy 262.89 168.91) (xy 287.02 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89f68257-f5d4-5df1-a14e-5696e64ba606")
+	)
+	(wire
+		(pts
+			(xy 332.74 129.54) (xy 332.74 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a893db7-9161-5825-9805-af4de23d6d0d")
+	)
+	(wire
+		(pts
+			(xy 262.89 132.08) (xy 262.89 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d2b3dff-cacd-5f4a-971e-f15becaaecf6")
+	)
+	(wire
+		(pts
+			(xy 151.13 194.31) (xy 161.29 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d82dbb9-4025-52fa-a6fe-2da9063243a9")
+	)
+	(wire
+		(pts
+			(xy 232.41 168.91) (xy 262.89 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "913eabc4-f509-5f2b-93b6-5e6a85cdef70")
+	)
+	(wire
+		(pts
+			(xy 335.28 40.64) (xy 363.22 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93046b63-c205-5e5d-88fc-2a92e1caf0ba")
+	)
+	(wire
+		(pts
+			(xy 160.02 111.76) (xy 171.45 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93bcec69-523c-5137-9675-1e5def8481c2")
+	)
+	(wire
+		(pts
+			(xy 311.15 132.08) (xy 311.15 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9787e383-4d8d-5cad-9274-6d7ac48e69ef")
+	)
+	(wire
+		(pts
+			(xy 132.08 114.3) (xy 160.02 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "996a3860-d1ac-5a3f-99b8-c0776b08f8b0")
+	)
+	(wire
+		(pts
+			(xy 95.25 109.22) (xy 95.25 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ad9c3c2-0c65-515d-aa81-4861455ecf70")
+	)
+	(wire
+		(pts
+			(xy 363.22 96.52) (xy 370.84 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f925c97-ad54-5fdb-9eb1-87cb2a773d0e")
+	)
+	(wire
+		(pts
+			(xy 287.02 132.08) (xy 311.15 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7ff39f6-afb7-5669-a996-45ca023a533f")
+	)
+	(wire
+		(pts
+			(xy 232.41 96.52) (xy 243.84 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aac5ee8b-290c-5d6a-ab75-53c0bd3320ab")
+	)
+	(wire
+		(pts
+			(xy 161.29 190.5) (xy 161.29 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae046cb5-38f6-5745-b525-6927fbf9afea")
+	)
+	(wire
+		(pts
+			(xy 82.55 137.16) (xy 82.55 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b02490a9-da59-591a-95dc-1dd9d938885f")
+	)
+	(wire
+		(pts
+			(xy 161.29 198.12) (xy 161.29 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b07ae5c5-e5e8-59b1-95d6-f3f5168953a1")
+	)
+	(wire
+		(pts
+			(xy 309.88 40.64) (xy 309.88 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d2b0f4-cebc-555d-a960-5b6b9ca60a65")
+	)
+	(wire
+		(pts
+			(xy 95.25 144.78) (xy 110.49 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0dacbea-368a-5ff5-9c7b-47b607275b6d")
+	)
+	(wire
+		(pts
+			(xy 100.33 40.64) (xy 118.11 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2378a5a-2a9f-5a84-803d-6478128eabc2")
+	)
+	(wire
+		(pts
+			(xy 154.94 40.64) (xy 154.94 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc0fa6d3-f538-59bc-9f31-d9286227ef90")
+	)
+	(wire
+		(pts
+			(xy 68.58 101.6) (xy 171.45 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf120350-c228-59a6-b683-e7988a25a05d")
+	)
+	(wire
+		(pts
+			(xy 222.25 96.52) (xy 232.41 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfe80d00-6d08-5a9a-b4c3-cb69735dfdf4")
+	)
+	(wire
+		(pts
+			(xy 297.18 40.64) (xy 309.88 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c62ac7d9-fd63-53a8-8b0b-2736954cf5fc")
+	)
+	(wire
+		(pts
+			(xy 297.18 60.96) (xy 309.88 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7228685-ef80-5f81-bc38-5817adc8cecd")
+	)
+	(wire
+		(pts
+			(xy 161.29 187.96) (xy 171.45 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c77b5d01-c5a8-546f-b6ed-9f5903e00c70")
+	)
+	(wire
+		(pts
+			(xy 287.02 168.91) (xy 311.15 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc6447ae-5c42-56bf-b47e-0ed2410d443c")
+	)
+	(wire
+		(pts
+			(xy 82.55 144.78) (xy 95.25 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde8dcf3-dea3-50a7-82d3-e5b2d906a070")
+	)
+	(wire
+		(pts
+			(xy 363.22 72.39) (xy 363.22 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde97f19-e2a8-5f44-adbd-f45bf37bc9c3")
+	)
+	(wire
+		(pts
+			(xy 250.19 66.04) (xy 250.19 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdfeb309-4785-56f8-966c-578ffaa7b5b0")
+	)
+	(wire
+		(pts
+			(xy 54.61 129.54) (xy 54.61 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5c86597-e46f-5bd4-8dc6-4cea88deb87b")
+	)
+	(wire
+		(pts
+			(xy 161.29 193.04) (xy 171.45 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7a5b34a-dee4-5a24-84eb-92a967cd7844")
+	)
+	(wire
+		(pts
+			(xy 118.11 40.64) (xy 118.11 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfa0a821-83aa-5b35-a7da-e9225133c102")
+	)
+	(wire
+		(pts
+			(xy 287.02 153.67) (xy 287.02 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e00f3ec7-909b-5110-ace7-58a0138e3cd9")
+	)
+	(wire
+		(pts
+			(xy 262.89 124.46) (xy 262.89 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0e56c4d-faaf-5f30-bab6-60cb9701e66a")
+	)
+	(wire
+		(pts
+			(xy 118.11 66.04) (xy 118.11 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e259942b-b1c2-5094-99d3-fd7268330483")
+	)
+	(wire
+		(pts
+			(xy 262.89 153.67) (xy 262.89 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e395b6ff-1749-5f83-8fbe-5d822fd8e263")
+	)
+	(wire
+		(pts
+			(xy 229.87 66.04) (xy 229.87 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4f77d96-fac3-5cb4-bff6-dfa293fc4bad")
+	)
+	(wire
+		(pts
+			(xy 76.2 40.64) (xy 82.55 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e676f51d-ea5d-5bee-923e-bd3697d1b1df")
+	)
+	(wire
+		(pts
+			(xy 82.55 40.64) (xy 82.55 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7a6862f-4916-5d9a-8597-62ec1f44b1d4")
+	)
+	(wire
+		(pts
+			(xy 161.29 195.58) (xy 161.29 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e83822c7-09b1-5694-9409-a6e449518613")
+	)
+	(wire
+		(pts
+			(xy 161.29 194.31) (xy 161.29 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea8aae13-3a8f-5511-a57f-bc83836e8144")
+	)
+	(wire
+		(pts
+			(xy 311.15 153.67) (xy 311.15 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaeb680d-78c2-5611-a011-d8ec95c26199")
+	)
+	(wire
+		(pts
+			(xy 284.48 119.38) (xy 284.48 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebfb0deb-6add-5e6d-a761-9e705a184c71")
+	)
+	(wire
+		(pts
+			(xy 161.29 187.96) (xy 161.29 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef3ea2ee-66ba-5dae-8061-85d5fb1a064a")
+	)
+	(wire
+		(pts
+			(xy 82.55 66.04) (xy 82.55 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2b37daf-d3a4-5f94-9cdf-dbde3dae8e4d")
+	)
+	(wire
+		(pts
+			(xy 161.29 185.42) (xy 161.29 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f55823ef-59bd-516d-8ca1-5cb15947123f")
+	)
+	(wire
+		(pts
+			(xy 332.74 168.91) (xy 401.32 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f62ea277-c20e-5818-a4b4-2c8e83c62a1e")
+	)
+	(wire
+		(pts
+			(xy 262.89 66.04) (xy 262.89 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f67eabff-a2d2-5cab-b997-88eaadb2dbe9")
+	)
+	(wire
+		(pts
+			(xy 254 96.52) (xy 284.48 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd388c93-64b4-5124-9cda-b3c50d404592")
+	)
+	(wire
+		(pts
+			(xy 68.58 83.82) (xy 76.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffcfecdf-9a59-5fe2-84fe-f023b4649a3f")
+	)
+	(label "VBUS_FILT"
+		(at 124.46 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "06cead5c-6753-5be8-b0cb-dbaba97cf568")
+	)
+	(label "GND"
+		(at 97.79 144.78 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "115e30c9-6c6a-5366-b438-3293e4736607")
+	)
+	(label "RF_BIAS"
+		(at 285.75 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "42fb97f7-e2ab-5f59-ad79-b178dccf56ba")
+	)
+	(label "GND"
+		(at 161.29 203.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "47cad192-9ce0-564f-9720-7f9fb1a0012a")
+	)
+	(label "USB_D-"
+		(at 115.57 101.6 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "48700e93-d8c5-52f5-9335-c30a58c7fc2d")
+	)
+	(label "3V3"
+		(at 236.22 66.04 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ec6f05f-a7b2-5257-bb41-16ae201714c6")
+	)
+	(label "BOOTSEL"
+		(at 142.24 114.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f001861-b354-5bb5-8bec-694f5bafc221")
+	)
+	(label "RF_AC"
+		(at 320.04 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "69ea19a4-557c-56ea-8897-199537b26a9f")
+	)
+	(label "CC1"
+		(at 73.66 109.22 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "725b969f-b665-5ea8-9f7d-10e538c92024")
+	)
+	(label "ADC2"
+		(at 234.95 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7912d55c-a021-526b-980a-f7fe03b3988f")
+	)
+	(label "ANT_5V_FUSED"
+		(at 276.86 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "866335d2-590e-5f13-a82e-ba634e1c1a04")
+	)
+	(label "GND"
+		(at 299.72 60.96 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "892a4048-011e-59d3-beea-47609fa72fcf")
+	)
+	(label "GND"
+		(at 250.19 88.9 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9aa03ba6-c9b9-5704-b756-cf064e392146")
+	)
+	(label "ANT_CHOKE_DC"
+		(at 341.63 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9edb1bd4-347a-5f8e-9621-5ba700046c71")
+	)
+	(label "VBUS"
+		(at 80.01 40.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b32fe986-6ad9-5e84-b0b0-87645ecdfccd")
+	)
+	(label "CC2"
+		(at 73.66 114.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b39829c1-5f5e-5d68-a0a6-a18a9cefad4e")
+	)
+	(label "USB_D+"
+		(at 115.57 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d73e9081-8f09-5973-8585-744625c38861")
+	)
+	(label "RF_IN"
+		(at 363.22 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "eacb963e-bc0f-553a-b969-48b93dafd804")
+	)
+	(label "ADC_BIAS_DC"
+		(at 288.29 132.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "edf35a93-4c03-5947-be91-2761674872ae")
+	)
+	(label "GND"
+		(at 100.33 72.39 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5791719-81a0-58bb-af6f-2e993fd82662")
+	)
+	(label "GND"
+		(at 317.5 168.91 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f96bcb42-4e37-5a5b-b542-3787b4e5ce54")
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:R")
+		(at 262.89 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03348035-1ffc-5161-b55a-c1431ec66d6f")
+		(property "Reference" "R5"
+			(at 265.43 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 265.43 148.209 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 262.89 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4219ecd3-dcb7-5321-8f7d-227f7d2c00e5")
+		)
+		(pin "2"
+			(uuid "ee09b3f1-ac4c-5d1e-9105-3d01ceca0c67")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 297.18 52.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "052499b9-a8cc-5193-99cb-514818aae285")
+		(property "Reference" "C7"
+			(at 294.64 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7uF 16V X7R"
+			(at 294.64 51.689 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 297.18 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 297.18 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9c0ce02-f036-5bda-a9f3-b91634e03852")
+		)
+		(pin "2"
+			(uuid "fdff49ed-8caf-5ac3-9b9c-7cb7abc8a261")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:TP")
+		(at 132.08 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14b97ba8-9230-56ed-957d-8f9550cf9db3")
+		(property "Reference" "TP1"
+			(at 132.08 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "BOOTSEL"
+			(at 132.08 108.839 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 132.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5b84b33-b530-5b15-be54-4730206a7347")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:R")
+		(at 82.55 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fd027e2-82a5-5514-807b-f0dceaa5f0a2")
+		(property "Reference" "R2"
+			(at 85.09 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 85.09 131.699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 82.55 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1c89034-6f11-5def-8e88-41bf6250d3c2")
+		)
+		(pin "2"
+			(uuid "a4dbb918-3242-5c9c-bcc2-51a5a45e0455")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:JumperNO")
+		(at 330.2 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "215cb241-b708-5b39-9e93-14317234c0a4")
+		(property "Reference" "JP1"
+			(at 330.2 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "BIAS ENABLE - 2.54 mm"
+			(at 330.2 37.719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DongleSDR-v2:Bias_Enable_PinHeader_1x02_P2.54mm_Horizontal"
+			(at 330.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10ae0ca7-7287-5ca8-9ce9-185746460d9f")
+		)
+		(pin "2"
+			(uuid "fd097aab-15f9-5141-8d82-17d55d04b2af")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:SupplyFlag")
+		(at 110.49 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32151c00-e007-5edb-8762-ac271e91bb66")
+		(property "Reference" "#FLG02"
+			(at 110.49 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 110.49 131.699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d9b9273-3483-5b98-a3cb-b93d0576e7d1")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:R")
+		(at 262.89 119.38 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32e81f42-dbb0-515d-a8f6-611343895980")
+		(property "Reference" "R4"
+			(at 265.43 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 265.43 118.999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 262.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69ae455e-ca3a-5b27-bd55-b62b82e6683a")
+		)
+		(pin "2"
+			(uuid "19bf2edb-e970-548f-a939-fe8fbd493707")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 311.15 96.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b0da5bc-d694-5994-af54-f1122bdcbbe8")
+		(property "Reference" "C2"
+			(at 311.15 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 311.15 93.599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 311.15 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 311.15 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7650c008-4d67-5399-aac4-bb0b04941fba")
+		)
+		(pin "2"
+			(uuid "bbadaee3-3d53-5a45-931e-d0ccc04c0ad2")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:TP")
+		(at 151.13 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "415d0814-94ca-521d-a4ac-b2c229db4265")
+		(property "Reference" "TP3"
+			(at 151.13 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 151.13 188.849 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 151.13 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 151.13 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc72b4ea-bdde-5ef7-8748-1bf6a9c3b8c0")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 118.11 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5390ed7e-501b-51b2-9d4a-1c7d1c7178a9")
+		(property "Reference" "C1"
+			(at 120.65 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 120.65 60.579 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 118.11 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 118.11 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7f86506-7c18-55e1-a41a-cff0292eb0f6")
+		)
+		(pin "2"
+			(uuid "6dff76be-8287-5e5e-b707-22a069db8934")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:SupplyFlag")
+		(at 133.35 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "550928e7-5d78-5176-89ef-200d9b34d226")
+		(property "Reference" "#FLG03"
+			(at 133.35 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 133.35 27.559 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 133.35 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f7b5471-0b32-5e8f-a2ff-df23a70300bf")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:R")
+		(at 284.48 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7174e13d-fd72-5d41-a54d-5e7d34c7754e")
+		(property "Reference" "R7"
+			(at 287.02 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 287.02 113.919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 284.48 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 284.48 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d78fbcdb-0484-51f8-aeea-e72be707acaa")
+		)
+		(pin "2"
+			(uuid "31a97a52-72c2-58ad-9d6e-62ac88f68fb4")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:R")
+		(at 248.92 96.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98cc4291-2642-590d-80c6-28fcc4c871f6")
+		(property "Reference" "R6"
+			(at 248.92 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 248.92 93.599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 248.92 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7c654c4-81c5-5e37-887c-fee225dbe53e")
+		)
+		(pin "2"
+			(uuid "ff05cf04-51d6-57f5-af0a-7ec093076111")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 287.02 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9964c8b4-d503-5785-a3e4-c8926a1359cb")
+		(property "Reference" "C6"
+			(at 289.56 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 289.56 148.209 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 287.02 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 287.02 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1b49128-ddef-5150-aaae-3c771b208b17")
+		)
+		(pin "2"
+			(uuid "728344ff-20bb-528c-9f50-a033c95a0246")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:R")
+		(at 332.74 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b04f1ba-1419-5ba1-8b26-83e49a1cdd01")
+		(property "Reference" "R3"
+			(at 335.28 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "49.9R"
+			(at 335.28 124.079 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 332.74 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76f2bd31-adcc-5f50-9554-7b655d72b9a1")
+		)
+		(pin "2"
+			(uuid "02028faa-9a57-5860-952e-920bce179a3e")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 232.41 123.19 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a104e85f-1496-5288-b1a0-ac18f973efed")
+		(property "Reference" "C4"
+			(at 234.95 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100pF"
+			(at 234.95 122.809 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 232.41 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00b91bbf-d64d-53b2-98f8-f45243583756")
+		)
+		(pin "2"
+			(uuid "bbf5757c-5751-5352-bf30-5c8e5bb9c7bb")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 350.52 96.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae676cc6-52e5-5b69-aabe-37e491b74570")
+		(property "Reference" "C5"
+			(at 350.52 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "100nF 25V X7R"
+			(at 350.52 93.599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 350.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 350.52 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "664739fc-3c2c-55b6-ba80-5f002fa62ab1")
+		)
+		(pin "2"
+			(uuid "f42bb3c7-8c2d-5834-9214-40f5200ef4a8")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:Schottky")
+		(at 309.88 52.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1c687a0-847c-5211-868c-bfb6bdaaaf4d")
+		(property "Reference" "D1"
+			(at 312.42 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG1020EA"
+			(at 312.42 51.689 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 309.88 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 309.88 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5404a04a-10dd-5c0c-b115-e74b2f421789")
+		)
+		(pin "2"
+			(uuid "a2b52fdd-a39f-529c-b616-8a0b495d97bd")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:SupplyFlag")
+		(at 76.2 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3380a71-bca7-51cd-be15-6d58023e7612")
+		(property "Reference" "#FLG01"
+			(at 76.2 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 76.2 27.559 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0750c79-f7e1-5059-93a0-ce9bb93f11c7")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:USB")
+		(at 54.61 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b81304ed-766f-5aa6-87b6-11d14eb775ed")
+		(property "Reference" "J1"
+			(at 54.61 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "USB-C USB 2.0"
+			(at 54.61 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+			(at 54.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A4"
+			(uuid "72493ead-e4cb-5a04-b798-32c9f8829f23")
+		)
+		(pin "A9"
+			(uuid "992ebee9-5170-5f66-b458-1d55af58e78f")
+		)
+		(pin "B4"
+			(uuid "9665594b-d381-5fb0-815a-0a50958b65f4")
+		)
+		(pin "B9"
+			(uuid "2d093a0c-8697-5e1c-8d18-e0bea2d77a1d")
+		)
+		(pin "A6"
+			(uuid "e56f8138-a3b8-54a2-b8f2-27e2d8e0afa2")
+		)
+		(pin "B6"
+			(uuid "b666c3fc-fa8c-51c2-9251-cf3fba428b6a")
+		)
+		(pin "A7"
+			(uuid "3bb57b52-90a6-51ec-bd40-73754c659ffd")
+		)
+		(pin "B7"
+			(uuid "1fc777e9-1880-5031-a60e-eb182cc3910e")
+		)
+		(pin "A5"
+			(uuid "d76d9497-c774-5057-9427-253cfd2af16f")
+		)
+		(pin "B5"
+			(uuid "23c60578-e3cc-5541-8b42-194b1866ef50")
+		)
+		(pin "A8"
+			(uuid "fe0be982-a981-5238-ac8e-77d8e31efffe")
+		)
+		(pin "B8"
+			(uuid "7eee6268-69d1-59ca-8de5-22dfce2299b4")
+		)
+		(pin "A1"
+			(uuid "ef92cdb9-499a-536d-9f1f-ed60043cc125")
+		)
+		(pin "A12"
+			(uuid "be9911b0-0543-5e65-9d67-5135b6cc44b5")
+		)
+		(pin "B1"
+			(uuid "90a8de44-01b7-5800-b285-278a0f1bd099")
+		)
+		(pin "B12"
+			(uuid "c40403ed-a046-5dc9-924d-56e6e39e6d8f")
+		)
+		(pin "SH"
+			(uuid "8c1962e3-0230-50ef-b44a-a7a71489f02b")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:Core2350B2")
+		(at 196.85 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b81da8b4-2697-561a-b7e6-4c26f57191f1")
+		(property "Reference" "U1"
+			(at 196.85 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Core2350B2"
+			(at 196.85 73.279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DongleSDR-v2:Core2350B2"
+			(at 196.85 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "P2.15"
+			(uuid "28d277ed-2728-5f3e-8cbf-543ff058c28e")
+		)
+		(pin "P2.9"
+			(uuid "4130f9aa-a5b1-56c5-9041-4ae5dad3a971")
+		)
+		(pin "P2.7"
+			(uuid "ad4b8417-7ce7-5b8d-b870-219c956ba593")
+		)
+		(pin "P2.5"
+			(uuid "2a8eb2e2-37f1-55d6-bb14-3b374715540f")
+		)
+		(pin "P2.11"
+			(uuid "5ab6cc03-6fc1-5b0b-83b3-665c524db2f7")
+		)
+		(pin "P2.16"
+			(uuid "62ecd72d-f170-53e6-be6c-da51a9dd8e2d")
+		)
+		(pin "P4.13"
+			(uuid "4383cf1d-8f19-58e6-ba76-4a920cd1fe90")
+		)
+		(pin "P1.1"
+			(uuid "d748c34b-b913-5d10-8615-a2a17d4a5761")
+		)
+		(pin "P2.1"
+			(uuid "0ac2d36c-0302-553d-8375-66a99263265c")
+		)
+		(pin "P2.8"
+			(uuid "c2d4d34d-5604-5ad9-81ce-c3822cb6672f")
+		)
+		(pin "P2.14"
+			(uuid "dac997e9-3f7a-5c4f-ba64-e56824cbec90")
+		)
+		(pin "P3.1"
+			(uuid "503822e6-b33a-5c70-848c-37354ecdc3ed")
+		)
+		(pin "P4.1"
+			(uuid "f2f36128-2467-5e6c-81ad-2c58bf37af0a")
+		)
+		(pin "P1.2"
+			(uuid "a2b54e64-fbc3-5966-804a-1ed2013a82d5")
+		)
+		(pin "P1.3"
+			(uuid "b6f011fb-ae90-5707-85e0-1f669605b907")
+		)
+		(pin "P1.4"
+			(uuid "1ac9ba5e-e7a3-5adf-8b42-3f81ccf182e9")
+		)
+		(pin "P1.5"
+			(uuid "827927c1-800c-5ca4-a8d7-76f2e49edb3e")
+		)
+		(pin "P1.6"
+			(uuid "25fc711a-5fb0-56b1-ab98-53774acc9115")
+		)
+		(pin "P1.7"
+			(uuid "ce01d798-348b-57b1-a727-e06de82d4e3a")
+		)
+		(pin "P1.8"
+			(uuid "7228d283-3765-51b2-b580-6ff7d336cb2e")
+		)
+		(pin "P1.9"
+			(uuid "867f6978-f87e-5014-8073-b2c8ad85f546")
+		)
+		(pin "P1.10"
+			(uuid "0c4bb2c2-c682-5855-9ee3-94bca3f492b1")
+		)
+		(pin "P1.11"
+			(uuid "495e59c4-3ce4-580c-8b0c-cc80336b156e")
+		)
+		(pin "P1.12"
+			(uuid "cfb044f1-a4fb-59db-b464-3446a981f748")
+		)
+		(pin "P1.13"
+			(uuid "59332872-b0e3-5fa1-a537-b63198d83054")
+		)
+		(pin "P1.14"
+			(uuid "eb4254a4-9634-5453-a135-c2c78bb7481b")
+		)
+		(pin "P1.15"
+			(uuid "b8041892-cc49-58d9-af0c-5a198bc7fb72")
+		)
+		(pin "P1.16"
+			(uuid "9a3848af-3c49-5486-aa65-2f1abe2911da")
+		)
+		(pin "P2.2"
+			(uuid "254bfb4e-e882-5fe7-97c5-bc8184bf1047")
+		)
+		(pin "P2.3"
+			(uuid "50b66719-6d7d-5710-bbbe-6bd400b7b1b9")
+		)
+		(pin "P2.4"
+			(uuid "85aaf35a-f6c9-5f7a-a04c-db0d104aae2a")
+		)
+		(pin "P2.6"
+			(uuid "dbe4d96a-c248-5712-b137-b5afd5b1123d")
+		)
+		(pin "P2.10"
+			(uuid "bbc7b9a8-1afb-583a-929b-9fdb08b69e59")
+		)
+		(pin "P2.12"
+			(uuid "65c5908d-b040-58f7-9e33-ee28d2d4a227")
+		)
+		(pin "P2.13"
+			(uuid "f85dca45-f83a-5d7a-b7e7-a1dd6dc3a191")
+		)
+		(pin "P3.2"
+			(uuid "b195a10f-c896-5a7b-a2c1-500a896cd144")
+		)
+		(pin "P3.3"
+			(uuid "e709fa00-f904-532c-bef0-39126a1d9c06")
+		)
+		(pin "P3.4"
+			(uuid "8aaae791-cc66-5e02-8782-1494997fbae3")
+		)
+		(pin "P3.5"
+			(uuid "2b22c971-d458-5feb-8bbd-6aa809e4cb80")
+		)
+		(pin "P3.6"
+			(uuid "906cba6f-03a4-57a4-a099-bf08ae89a243")
+		)
+		(pin "P3.7"
+			(uuid "fac892ef-e7fd-55d1-ad64-fbc4b67eec9d")
+		)
+		(pin "P3.8"
+			(uuid "b2e2476f-9aec-5bcc-ba81-ddbf3476bfd9")
+		)
+		(pin "P3.9"
+			(uuid "d04eccbb-d652-55b8-8d2a-d5ec5703e79a")
+		)
+		(pin "P3.10"
+			(uuid "812b4cdc-8e8e-5945-85be-34b9dc539634")
+		)
+		(pin "P3.11"
+			(uuid "9038ad89-2f50-52b7-b6a3-a5bac4dedcae")
+		)
+		(pin "P3.12"
+			(uuid "99d9b341-b4ca-5dd6-8e80-da1a705b4766")
+		)
+		(pin "P3.13"
+			(uuid "90f448fd-494d-540e-a9e7-dd7b84a9eab3")
+		)
+		(pin "P3.14"
+			(uuid "2cf7101a-9f1d-5088-ba2d-a12b9f7bfbae")
+		)
+		(pin "P3.15"
+			(uuid "58ea511b-614e-57f3-9514-8676abd5ca54")
+		)
+		(pin "P3.16"
+			(uuid "4480bda8-71dd-5517-ab14-42345ee1054b")
+		)
+		(pin "P4.2"
+			(uuid "e1dde245-cb83-5e85-9ef5-56a63f6f6978")
+		)
+		(pin "P4.3"
+			(uuid "1ab64aa3-47cb-579d-8504-e1e0d5be08b0")
+		)
+		(pin "P4.4"
+			(uuid "ec495afa-75c1-59a6-9812-df49ef34119e")
+		)
+		(pin "P4.5"
+			(uuid "dd8ccb7d-8768-583d-b53b-84bd3f1ab79b")
+		)
+		(pin "P4.6"
+			(uuid "0936688a-eaa5-564f-bc38-3ca71727a9af")
+		)
+		(pin "P4.7"
+			(uuid "154bc65e-af10-5c1c-ab0d-6a7b9f5a9262")
+		)
+		(pin "P4.8"
+			(uuid "6d080672-cdab-5102-b6c8-885d5dd563db")
+		)
+		(pin "P4.9"
+			(uuid "7e442f60-9f7a-5feb-b513-129cb8183986")
+		)
+		(pin "P4.10"
+			(uuid "1258044c-bb25-5b54-998a-8e67c9cb203c")
+		)
+		(pin "P4.11"
+			(uuid "f86ba216-2c84-58d9-bba8-d4ea9ae8ccbf")
+		)
+		(pin "P4.12"
+			(uuid "503cc998-20fa-570b-8905-118a6868be0c")
+		)
+		(pin "P4.14"
+			(uuid "ae64b4d7-b9fb-524f-a8ca-a27d264df052")
+		)
+		(pin "P4.15"
+			(uuid "8859228a-9854-5129-a76d-968620a510b5")
+		)
+		(pin "P4.16"
+			(uuid "66fab61d-a3be-5983-9901-b24503a64ae3")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:R")
+		(at 95.25 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bcf5b1bd-ea5e-5239-b4be-c72a22df0808")
+		(property "Reference" "R1"
+			(at 97.79 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 97.79 131.699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 95.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 95.25 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9da6ea7-381a-515a-b020-9d088b0d1f48")
+		)
+		(pin "2"
+			(uuid "4876ad6b-3f9b-5a10-8da9-cd190d062bf7")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 311.15 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd3cb4dc-256b-59fb-a097-968d51305d8f")
+		(property "Reference" "C9"
+			(at 313.69 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 16V X7R"
+			(at 313.69 148.209 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 311.15 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 311.15 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "714ce082-88c2-51b0-941e-2954ee9b93ca")
+		)
+		(pin "2"
+			(uuid "07529f1a-e735-5969-b10f-b557d78ede00")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:FB")
+		(at 95.25 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c76c58c1-7716-515c-9f3a-14044d95694f")
+		(property "Reference" "FB1"
+			(at 95.25 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "BLM31PG121SN1L"
+			(at 95.25 37.719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_1206_3216Metric_Pad1.22x1.90mm_HandSolder"
+			(at 95.25 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 95.25 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "964a44ff-775c-558e-95fd-3076ac836f5a")
+		)
+		(pin "2"
+			(uuid "ab8a91aa-d145-5494-af44-5e2d061d1d6c")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "FB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:L")
+		(at 363.22 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d063b4fb-f88f-5ab5-b3d6-d163164be038")
+		(property "Reference" "L1"
+			(at 365.76 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330uH SWPA4030S331MT"
+			(at 365.76 66.929 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA4030S"
+			(at 363.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ic112.com/uploads/pdf/20171019/SWPA6028S3R3MT.pdf#page=9"
+			(at 363.22 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9640095-1f6a-5997-a763-a1fd629eb3a6")
+		)
+		(pin "2"
+			(uuid "9ebb129e-001c-5486-ba0c-95b9381b6201")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:SMA")
+		(at 386.08 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d35bacfd-6666-512e-a623-c22ad5754c3f")
+		(property "Reference" "J2"
+			(at 386.08 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Amphenol 132289"
+			(at 386.08 89.789 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DongleSDR-v2:SMA_Amphenol_132289_EdgeMount"
+			(at 386.08 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ab5f521-ffdf-547c-93a1-9239b06d64c8")
+		)
+		(pin "2"
+			(uuid "6cfb4bbe-0ed5-5827-9e15-33914b3c36a7")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 82.55 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e031cde6-2345-5257-b545-7fc9b0cf5bed")
+		(property "Reference" "C8"
+			(at 85.09 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 85.09 60.579 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 82.55 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82eaa7f5-b11c-54e6-bb82-c4000de6822c")
+		)
+		(pin "2"
+			(uuid "40fb1d72-7326-5ced-96a7-14b41e58aef4")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:Polyfuse")
+		(at 260.35 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2d65459-d882-56fd-b62e-dd1e5ac9a9e2")
+		(property "Reference" "F1"
+			(at 260.35 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "SMD0805P002TF"
+			(at 260.35 37.719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DongleSDR-v2:PPTC_0805_Polytronics_HandSolder"
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2024/11/C495352.pdf"
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 260.35 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ed926fa-1cbf-5108-8320-433df7ef5957")
+		)
+		(pin "2"
+			(uuid "f707582f-3932-5d59-b1f2-09485dd8abc6")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DongleSDR-v2:C")
+		(at 250.19 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f60b5f8a-11d7-59dd-865f-72748e576a33")
+		(property "Reference" "C3"
+			(at 252.73 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 252.73 78.359 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 250.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 250.19 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f99ea52e-5045-5b37-8e70-645434c7e960")
+		)
+		(pin "2"
+			(uuid "72789354-60e7-5741-bd0c-77bdac050ea0")
+		)
+		(instances
+			(project "DongleSDR-v2"
+				(path "/ffe173ae-03cf-5fe5-bb67-d9c2c87d43c6"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

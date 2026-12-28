@@ -1,0 +1,20 @@
+# Emulator compatibility variant of the official ESP-Hosted 3.0.6 C6 STA CP.
+# STREAM is the legacy-compatible mode documented by esp-emulator; production
+# hardware can use the 3.0.6 default SW_AGGR mode after this pilot is proven.
+CONFIG_ESP_HOSTED=y
+CONFIG_ESP_HOSTED_CP=y
+CONFIG_ESP_HOSTED_CP_FOR_MCU=y
+CONFIG_ESP_HOSTED_CP_RPC_V2=y
+CONFIG_ESP_HOSTED_CP_FEAT_WIFI=y
+
+CONFIG_ESP_WIFI_ENTERPRISE_SUPPORT=n
+CONFIG_BT_ENABLED=n
+
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions_eh_cp_ota_4m.csv"
+
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_WIFI_NVS_ENABLED=y
+
+CONFIG_EH_TRANSPORT_CP_SDIO_MODE_STREAM=y

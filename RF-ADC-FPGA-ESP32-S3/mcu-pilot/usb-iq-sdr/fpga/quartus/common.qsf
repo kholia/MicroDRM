@@ -1,0 +1,31 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 20.1.0
+set_global_assignment -name LAST_QUARTUS_VERSION "20.1.0 Lite Edition"
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 256
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name ON_CHIP_BITSTREAM_DECOMPRESSION OFF
+set_global_assignment -name GENERATE_RBF_FILE ON
+set_global_assignment -name OPTIMIZATION_MODE "AGGRESSIVE AREA"
+set_global_assignment -name AUTO_RESOURCE_SHARING ON
+set_global_assignment -name STATE_MACHINE_PROCESSING MINIMAL_BITS
+set_global_assignment -name PHYSICAL_SYNTHESIS_COMBO_LOGIC ON
+set_global_assignment -name PHYSICAL_SYNTHESIS_REGISTER_DUPLICATION ON
+set_global_assignment -name PHYSICAL_SYNTHESIS_REGISTER_RETIMING ON
+set_global_assignment -name AUTO_RAM_RECOGNITION ON
+set_global_assignment -name AUTO_DSP_RECOGNITION ON
+set_global_assignment -name VERILOG_MACRO "CYCLONE_IV=1"
+
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/ad9226_usb_iq_ep4ce6_50.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/ad9226_ddc_48k.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/complex_channel_fir_63.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/iq_i2s_tx.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/uart_tune_rx.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../../fpga-ad9226-cyclone4/rtl/cyclone4_clocking.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../../fpga-ad9226-cyclone4/rtl/fpga_status_leds.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../../fpga-ms9280-front-end/ms9280_ddc_24k.sv
+set_global_assignment -name SEARCH_PATH ../../../fpga-ms9280-front-end
+
+set_global_assignment -name SDC_FILE timing.sdc

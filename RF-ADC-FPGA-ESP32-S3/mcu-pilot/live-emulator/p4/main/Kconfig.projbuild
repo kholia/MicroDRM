@@ -1,0 +1,34 @@
+menu "Dream live emulator pilot"
+
+config DREAM_WIFI_SSID
+    string "Emulated Wi-Fi SSID"
+    default "backup"
+
+config DREAM_WIFI_PASSWORD
+    string "Emulated Wi-Fi password"
+    default "mypassword"
+
+config DREAM_SPYSERVER_HOST
+    string "SpyServer IPv4 address"
+    default "192.168.1.53"
+
+config DREAM_SPYSERVER_PORT
+    int "SpyServer TCP port"
+    range 1 65535
+    default 5555
+
+config DREAM_SPYSERVER_FREQUENCY
+    int "SpyServer center frequency in Hz"
+    default 778000
+
+config DREAM_SPYSERVER_GAIN
+    int "SpyServer gain index"
+    range 0 100
+    default 8
+
+config DREAM_CAPTURE_COMPLEX_SAMPLES
+    int "Complex IQ samples required by the live gate"
+    range 192000 1920000
+    default 384000
+
+endmenu

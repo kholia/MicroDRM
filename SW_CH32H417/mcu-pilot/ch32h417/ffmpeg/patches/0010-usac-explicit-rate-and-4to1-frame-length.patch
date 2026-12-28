@@ -1,0 +1,24 @@
+diff --git a/libavcodec/aac/aacdec.c b/libavcodec/aac/aacdec.c
+--- a/libavcodec/aac/aacdec.c
++++ b/libavcodec/aac/aacdec.c
+@@ -1156,7 +1156,7 @@
+         return AVERROR_INVALIDDATA;
+     }
+ 
+-    if (m4ac->sampling_index > 12) {
++    if (m4ac->sampling_index > 12 && m4ac->object_type != AOT_USAC) {
+         av_log(avctx, AV_LOG_ERROR,
+                "invalid sampling rate index %d\n",
+                m4ac->sampling_index);
+diff --git a/libavcodec/mpeg4audio.c b/libavcodec/mpeg4audio.c
+--- a/libavcodec/mpeg4audio.c
++++ b/libavcodec/mpeg4audio.c
+@@ -158,7 +158,7 @@
+                                 core_sbr_frame_len_idx == 2;
+         sbr_ratio = core_sbr_frame_len_idx == 2 ? 2 :
+                     core_sbr_frame_len_idx == 3 ? 3 :
+-                    core_sbr_frame_len_idx == 4 ? 1 :
++                    core_sbr_frame_len_idx == 4 ? 4 :
+                     0;
+ 
+         if (sbr_ratio == 2) {
